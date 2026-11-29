@@ -67121,5 +67121,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 162404,
+    "date": "2026-11-29T17:45:05+00:00",
+    "date_local": "2026-11-30T01:45:05+08:00",
+    "month": "2026-11",
+    "sender_id": 8757848424,
+    "text": "我靠，有做合约的不，你们去看看这个博主 @niubizuidiao 胜率这么高还天天发单，妈的每天都赚个七八倍，神了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
