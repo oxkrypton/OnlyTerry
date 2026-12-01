@@ -40,5 +40,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 162589,
+    "date": "2026-12-01T02:13:08+00:00",
+    "date_local": "2026-12-01T10:13:08+08:00",
+    "month": "2026-12",
+    "sender_id": 1297706705,
+    "text": "有人最近持续加仓NVDA吗",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
