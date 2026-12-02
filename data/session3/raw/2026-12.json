@@ -1328,5 +1328,19 @@
     "reply_to_msg_id": 162861,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 162893,
+    "date": "2026-12-02T06:17:43+00:00",
+    "date_local": "2026-12-02T14:17:43+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "但是开放的话，美国的模型ROI又可能很低，毕竟目前看并没有绝对的护城河@hanzhong320",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
