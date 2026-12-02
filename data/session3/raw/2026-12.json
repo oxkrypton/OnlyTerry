@@ -347,7 +347,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162723,
@@ -375,7 +375,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162725,
@@ -389,7 +389,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162727,
@@ -417,7 +417,7 @@
     "grouped_id": null,
     "reply_to_msg_id": 162727,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162729,
@@ -445,7 +445,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162731,
@@ -459,7 +459,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162732,
@@ -501,7 +501,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162735,
@@ -529,7 +529,7 @@
     "grouped_id": null,
     "reply_to_msg_id": 162732,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162737,
@@ -543,7 +543,7 @@
     "grouped_id": null,
     "reply_to_msg_id": 162735,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162738,
@@ -557,7 +557,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162739,
@@ -585,7 +585,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162741,
@@ -669,7 +669,7 @@
     "grouped_id": null,
     "reply_to_msg_id": 162742,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162747,
@@ -683,7 +683,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162748,
@@ -697,7 +697,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162749,
@@ -725,7 +725,7 @@
     "grouped_id": null,
     "reply_to_msg_id": 162749,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162753,
@@ -739,7 +739,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162754,
@@ -879,7 +879,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162768,
@@ -893,7 +893,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162769,
@@ -935,7 +935,7 @@
     "grouped_id": null,
     "reply_to_msg_id": 162768,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162772,
@@ -963,7 +963,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162774,
@@ -991,7 +991,7 @@
     "grouped_id": null,
     "reply_to_msg_id": 162773,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162776,
@@ -1089,7 +1089,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162796,
@@ -1103,7 +1103,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 162823,
@@ -1383,6 +1383,6 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   }
 ]
