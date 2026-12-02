@@ -54,5 +54,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 162932,
+    "date": "2026-12-02T09:12:05+00:00",
+    "date_local": "2026-12-02T17:12:05+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "🔴 12/2 加密貨幣每日摘要\n大餅貼著六萬美元，今天最有戲的卻是幣安律師：直接把法院文件送進駭客錢包。市場偏弱，Perp DEX仍有空投與機構產品話題。\n\n-1.37%｜$BTC 報59,996.53美元，24小時下跌834.89美元。\n-1.35%｜$ETH 報1,678.03美元，24小時下跌22.95美元。\n價格統一採12月2日09:00:04 UTC快照，都是即時價，非收盤價。\n\n💸 ETF資金面仍有壓力。The Block於12月1日美東凌晨更新的看板，顯示BTC與ETH現貨ETF單日分別淨流出3.89億、6,940萬美元。這是既有快照，並非12月2日美股交易日結算，也別把不同來源的數字混加。\n\n⚖️ 幣安鏈上送法院文件\n律師透過小額BTC轉帳，向23,444個與10月失竊案相關的地址送達法律通知；阿布達比法院命令涉及最高65億美元資產凍結，要求收件者14天內歸還資產或提出善意取得說明。\n\nCoinDesk追查發現，約94%的地址早已清空，另有19個地址仍持有18,270枚未移動BTC。這招讓通知有跡可循，但轉帳本身無法凍結比特幣，距離追回資產還有路要走。\n\n🛠️ -0.67%｜$XRP 報0.94660美元\nRipple與部分驗證者撤回借貸修正案支持，原訂12月啟用的時程暫停。最後一輪形式化驗證發現待修問題，功能尚未上主網，沒有資金受影響；接下來看修正、獨立驗證與重新投票。\n\n🎁 Variational開放VAR空投登記\nOmni用戶須曾交易並取得至少1點獎勵積分，最終期限為2027年2月26日美東晚間7點；項目仍以今年底發幣為目標，早晚登記分批發放。報導當時平台24小時交易量達35.8億美元，但台灣等地用戶受限，積分也不保證配額，VAR尚無可核實的現貨漲跌幅。\n\n🏦 富達確認Hyperliquid信託登記\n富達確認11月19日成立Fidelity Hyperliquid Fund，ETF分析師Eric Balchunas也在X上回應。Perp DEX又多了一個機構敘事，但州級信託登記距離ETF上市仍有程序，產品形式、費率與時間表都還沒公布。\n\nhttps://www.alphalab.site/2026-12-02-daily-crypto-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 162934,
+    "date": "2026-12-02T09:21:30+00:00",
+    "date_local": "2026-12-02T17:21:30+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab | Pionex 於今天晚上 20:00~21:00 直播活動，主題如下：\n•新手交易前該學會的事\n\nAlphaLab × Pionex：\nhttps://hackbear.tv/pionex\n\nAlphaLab Pionex LINE ：\nhttps://reurl.cc/5X5Ldq",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": 162524,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
