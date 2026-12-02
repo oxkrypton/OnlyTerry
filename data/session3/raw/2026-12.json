@@ -1314,5 +1314,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 162886,
+    "date": "2026-12-02T04:45:54+00:00",
+    "date_local": "2026-12-02T12:45:54+08:00",
+    "month": "2026-12",
+    "sender_id": 709913657,
+    "text": "老黃的邏輯是不能完全限制，這樣會讓華為這樣的公司直接拿完中國市場，讓它壯大；要在美國持續領先的基礎上供應給中國",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 162861,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
