@@ -1202,5 +1202,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 162838,
+    "date": "2026-12-02T00:36:06+00:00",
+    "date_local": "2026-12-02T08:36:06+08:00",
+    "month": "2026-12",
+    "sender_id": 626055684,
+    "text": "RIP",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 162823,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 162839,
+    "date": "2026-12-02T00:36:52+00:00",
+    "date_local": "2026-12-02T08:36:52+08:00",
+    "month": "2026-12",
+    "sender_id": 5881038197,
+    "text": "哇靠 一覺醒來股神沒了？？😭😭😭😭",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 162823,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 162840,
+    "date": "2026-12-02T00:51:58+00:00",
+    "date_local": "2026-12-02T08:51:58+08:00",
+    "month": "2026-12",
+    "sender_id": 7627568273,
+    "text": "是啊，还有蝙蝠侠的管家，好像一样年纪。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
