@@ -236,5 +236,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163389,
+    "date": "2026-12-03T10:44:44+00:00",
+    "date_local": "2026-12-03T18:44:44+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab & Okx 12月份課表已發佈～\n\n使用 AlphaLab 的 OKX 邀請連結註冊後，請透過 UID 完成驗證。\n\n還沒註冊的夥伴，可以從這裡開始：\nhttps://hackbear.tv/okx\n\n註冊完成後，歡迎加入 OKX 用戶 LINE 群：\nhttps://reurl.cc/6X84XZ",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
