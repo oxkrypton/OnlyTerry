@@ -2574,5 +2574,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163444,
+    "date": "2026-12-03T14:08:41+00:00",
+    "date_local": "2026-12-03T22:08:41+08:00",
+    "month": "2026-12",
+    "sender_id": 6299877379,
+    "text": "今天聽證會，明天非農",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163451,
+    "date": "2026-12-03T14:51:49+00:00",
+    "date_local": "2026-12-03T22:51:49+08:00",
+    "month": "2026-12",
+    "sender_id": 7140796678,
+    "text": "VIX抄底指南",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
