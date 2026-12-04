@@ -3778,5 +3778,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163800,
+    "date": "2026-12-04T18:06:58+00:00",
+    "date_local": "2026-12-05T02:06:58+08:00",
+    "month": "2026-12",
+    "sender_id": 6767265678,
+    "text": "btc跌破5w了😭",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163801,
+    "date": "2026-12-04T18:19:04+00:00",
+    "date_local": "2026-12-05T02:19:04+08:00",
+    "month": "2026-12",
+    "sender_id": 7645861269,
+    "text": "痛，昨日加仓了😭",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163802,
+    "date": "2026-12-04T18:30:49+00:00",
+    "date_local": "2026-12-05T02:30:49+08:00",
+    "month": "2026-12",
+    "sender_id": 8110496596,
+    "text": "各位預估nvda多久能漲回原先高點",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
