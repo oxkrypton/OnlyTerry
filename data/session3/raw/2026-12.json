@@ -3862,5 +3862,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163811,
+    "date": "2026-12-04T20:25:08+00:00",
+    "date_local": "2026-12-05T04:25:08+08:00",
+    "month": "2026-12",
+    "sender_id": 6850642631,
+    "text": "BTC这跌法太恐怖了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163812,
+    "date": "2026-12-04T20:39:34+00:00",
+    "date_local": "2026-12-05T04:39:34+08:00",
+    "month": "2026-12",
+    "sender_id": 549970641,
+    "text": "最新消息：🇺🇸 Elon Musk 身家 12 月 4 日一日蒸發逾 360 億美元。《福布斯》估算，跌幅約佔身家 4%，降至約 8,620 億美元。Tesla 股價跌逾 3%，SpaceX 股價盤中亦跌穿 135 美元招股價。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
