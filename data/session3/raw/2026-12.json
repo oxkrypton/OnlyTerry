@@ -2938,5 +2938,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163569,
+    "date": "2026-12-04T02:35:14+00:00",
+    "date_local": "2026-12-04T10:35:14+08:00",
+    "month": "2026-12",
+    "sender_id": 8818954611,
+    "text": "有人聊聊黄金吗 现在是不是可以大仓位买",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163577,
+    "date": "2026-12-04T02:54:43+00:00",
+    "date_local": "2026-12-04T10:54:43+08:00",
+    "month": "2026-12",
+    "sender_id": 1105049751,
+    "text": "有喔，因為我之前買太高，所以賣掉一些",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 163519,
+    "reply_quote": null,
+    "deleted": false
   }
 ]

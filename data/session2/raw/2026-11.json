@@ -1736,7 +1736,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 158952,
@@ -1750,7 +1750,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 158954,
@@ -1764,7 +1764,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 158955,
@@ -1778,7 +1778,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 159025,
