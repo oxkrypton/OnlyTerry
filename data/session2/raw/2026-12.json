@@ -516,5 +516,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163760,
+    "date": "2026-12-04T14:13:15+00:00",
+    "date_local": "2026-12-04T22:13:15+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab & Okx 12月份課表更新～\n\n使用 AlphaLab 的 OKX 邀請連結註冊後，請透過 UID 完成驗證。\n\n還沒註冊的夥伴，可以從這裡開始：\nhttps://hackbear.tv/okx\n\n註冊完成後，歡迎加入 OKX 用戶 LINE 群：\nhttps://reurl.cc/6X84XZ",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163761,
+    "date": "2026-12-04T14:30:16+00:00",
+    "date_local": "2026-12-04T22:30:16+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab | OKX \n【限時開放】幣圈最強 AI 系統《數據獵手》免費試用！\n\n讓大數據幫你全天候掃描市場，精準捕捉第一手多空訊號\n\n名額有限，現在就找小幫手開通！\n\n小幫手 LINE 搜尋：@274ksugc\n\n還沒註冊的夥伴，可以從這裡開始：\nhttps://hackbear.tv/okx\n\n註冊完成後，歡迎加入 OKX 用戶 LINE 群：\nhttps://reurl.cc/6X84XZ",
+    "media": null,
+    "media_type": "video",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
