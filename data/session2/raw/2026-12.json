@@ -740,5 +740,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163906,
+    "date": "2026-12-05T04:33:05+00:00",
+    "date_local": "2026-12-05T12:33:05+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab 交易策略截至 12/05，BTC 三方力道實盤帳戶淨值增加約 45%（從 5,000 到 7,267 USDT）🙂 \n\n如果你想知道怎麼使用，歡迎加入～\n\nAlphaLab 交易策略\nhttps://www.alphalab.site/category/crypto/trading\n\nTerry | OKX 邀請碼\nhttps://hackbear.tv/okx\n\nAlphalab | OKX LINE 社群\nhttps://reurl.cc/6X84XZ",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
