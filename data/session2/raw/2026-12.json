@@ -796,5 +796,61 @@
     "reply_to_msg_id": 163907,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163916,
+    "date": "2026-12-05T08:02:22+00:00",
+    "date_local": "2026-12-05T16:02:22+08:00",
+    "month": "2026-12",
+    "sender_id": 7790057236,
+    "text": "这年头真是很妖啊，谁能想到4万的比特币，谁能想到120块的英伟达",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 163907,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163917,
+    "date": "2026-12-05T08:25:00+00:00",
+    "date_local": "2026-12-05T16:25:00+08:00",
+    "month": "2026-12",
+    "sender_id": 6894354005,
+    "text": "好纠结要不要抄底啊。刚混进了xhs那个叫夜雨的dc群，看他说nvda可能要从最高点跌80%😳",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163918,
+    "date": "2026-12-05T08:25:30+00:00",
+    "date_local": "2026-12-05T16:25:30+08:00",
+    "month": "2026-12",
+    "sender_id": 6894354005,
+    "text": "有点匪夷所思",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163919,
+    "date": "2026-12-05T08:26:08+00:00",
+    "date_local": "2026-12-05T16:26:08+08:00",
+    "month": "2026-12",
+    "sender_id": 6894354005,
+    "text": "但btc44000和其他几个大方向都被他说中了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
