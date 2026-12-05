@@ -908,5 +908,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163960,
+    "date": "2026-12-05T15:42:10+00:00",
+    "date_local": "2026-12-05T23:42:10+08:00",
+    "month": "2026-12",
+    "sender_id": 775433466,
+    "text": "https://youtu.be/q9JM58UU_m4?si=sH5TcISkbgjpezQP",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163961,
+    "date": "2026-12-05T15:43:01+00:00",
+    "date_local": "2026-12-05T23:43:01+08:00",
+    "month": "2026-12",
+    "sender_id": 775433466,
+    "text": "有點意外BTC變成倉位4%，Terry沒有選擇這時候加倉",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
