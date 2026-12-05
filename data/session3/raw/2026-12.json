@@ -4016,5 +4016,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 163840,
+    "date": "2026-12-05T00:17:08+00:00",
+    "date_local": "2026-12-05T08:17:08+08:00",
+    "month": "2026-12",
+    "sender_id": 6697546281,
+    "text": "I always think crypto is a scam and it will go to zero",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163841,
+    "date": "2026-12-05T00:18:31+00:00",
+    "date_local": "2026-12-05T08:18:31+08:00",
+    "month": "2026-12",
+    "sender_id": 6697546281,
+    "text": "有買過ibit一陣子但抱不久就賣掉了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 163845,
+    "date": "2026-12-05T00:28:15+00:00",
+    "date_local": "2026-12-05T08:28:15+08:00",
+    "month": "2026-12",
+    "sender_id": 709913657,
+    "text": "我用過crypto後真的覺得很方便，難怪傳統金融會想阻擋，但隨著穩定幣的發行，除了主流之外其他幣的重要性就是個問題",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
