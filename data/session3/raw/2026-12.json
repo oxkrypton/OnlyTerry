@@ -4800,5 +4800,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164153,
+    "date": "2026-12-06T03:09:05+00:00",
+    "date_local": "2026-12-06T11:09:05+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "我現在持續買入也是這兩隻, 但QQQ跟VOO有蠻多成分股也是重複的\n如果風險要更分散就VT",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164131,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164169,
+    "date": "2026-12-06T03:53:58+00:00",
+    "date_local": "2026-12-06T11:53:58+08:00",
+    "month": "2026-12",
+    "sender_id": 6458654566,
+    "text": "因为我会买lead call option",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164170,
+    "date": "2026-12-06T03:54:13+00:00",
+    "date_local": "2026-12-06T11:54:13+08:00",
+    "month": "2026-12",
+    "sender_id": 6458654566,
+    "text": "所以Voo ， VT 的option 量会大吗？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
