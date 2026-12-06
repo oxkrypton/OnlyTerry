@@ -4912,5 +4912,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164285,
+    "date": "2026-12-06T14:57:02+00:00",
+    "date_local": "2026-12-06T22:57:02+08:00",
+    "month": "2026-12",
+    "sender_id": 7775259503,
+    "text": "btc什么时候买合适？怎么又拉上去了，还想在45000-40000买多点-38000买多点，结果刚好卡在41000。。。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
