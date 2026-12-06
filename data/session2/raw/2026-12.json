@@ -1258,5 +1258,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164206,
+    "date": "2026-12-06T05:59:28+00:00",
+    "date_local": "2026-12-06T13:59:28+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "理性會告訴自己要有歸零心態\n實際上發生心態情緒有沒有辦法\n是另一回事",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164187,
+    "reply_quote": null,
+    "deleted": false
   }
 ]

@@ -4856,5 +4856,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164205,
+    "date": "2026-12-06T05:57:28+00:00",
+    "date_local": "2026-12-06T13:57:28+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "我川就是任性",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164189,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164207,
+    "date": "2026-12-06T05:59:59+00:00",
+    "date_local": "2026-12-06T13:59:59+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "對金色的東西都有興趣",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
