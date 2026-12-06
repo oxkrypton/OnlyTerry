@@ -4842,5 +4842,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164189,
+    "date": "2026-12-06T04:24:29+00:00",
+    "date_local": "2026-12-06T12:24:29+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "帶走金鏟子！？ 🤗\nhttps://x.com/DiamondArena_/status/2129005307032649931?a=UicJ3NWsVwNGkoor07U&s=20",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
