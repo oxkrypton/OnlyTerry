@@ -4618,5 +4618,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164095,
+    "date": "2026-12-06T01:10:31+00:00",
+    "date_local": "2026-12-06T09:10:31+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "我覺得非常難\n他現在會是第一\n是因為比較早切入企業端\n的確有早入者優勢\n但模型迭代太快\n追趕很快",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 163993,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164096,
+    "date": "2026-12-06T01:11:19+00:00",
+    "date_local": "2026-12-06T09:11:19+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "而且Anthropic 越看真的是家邪門的公司\n看了很多影片都覺得頗creepy \n這樣真的能持續吸引到好員工？\n我很懷疑",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
