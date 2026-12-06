@@ -4884,5 +4884,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164208,
+    "date": "2026-12-06T06:01:12+00:00",
+    "date_local": "2026-12-06T14:01:12+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "可能對黃莖也很有興趣\n難怪處處護著老黃",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164207,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164221,
+    "date": "2026-12-06T06:39:03+00:00",
+    "date_local": "2026-12-06T14:39:03+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "唯一不敢對產油國那些人下手，因為他們太硬",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
