@@ -1370,5 +1370,33 @@
     "reply_to_msg_id": 164290,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164371,
+    "date": "2026-12-07T05:30:18+00:00",
+    "date_local": "2026-12-07T13:30:18+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "哈囉各位 AlphaLab 的群友們，我們的 Bitfinex 放貸機器人 Owly 歐力，今天開始在群內公測了！現在用我的連結註冊就可以獲得 $20u 的使用額度。另外我們有一個限時的優惠，假如你已經在其他平台付費使用 Bitfinex 放貸，搬移到 Owly 我們會補貼最高 $50u 的現金～ 所以一共最多可以獲得 $70u\n\n已經有 Bitfinex 帳號的朋友們歡迎大家來加入！\n\nhttps://owly.finance/?ref=terry",
+    "media": "data/session2/media/164371.jpg",
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164373,
+    "date": "2026-12-07T05:33:04+00:00",
+    "date_local": "2026-12-07T13:33:04+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "這是我們的 DC 連結：\nhttps://owly.finance/discord",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]

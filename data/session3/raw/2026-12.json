@@ -4968,5 +4968,61 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164374,
+    "date": "2026-12-07T05:47:26+00:00",
+    "date_local": "2026-12-07T13:47:26+08:00",
+    "month": "2026-12",
+    "sender_id": 271796613,
+    "text": "有40%那么夸张吗",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164376,
+    "date": "2026-12-07T05:53:07+00:00",
+    "date_local": "2026-12-07T13:53:07+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "沒人用啊，你會為了吃白飯喝水花大錢嗎",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164377,
+    "date": "2026-12-07T05:53:44+00:00",
+    "date_local": "2026-12-07T13:53:44+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "全球有2億人用我覺得就算多了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164380,
+    "date": "2026-12-07T05:55:03+00:00",
+    "date_local": "2026-12-07T13:55:03+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "股票是給有錢人玩的，70%的人過過小日子就好了，一輩子不需要這麼刺激",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
