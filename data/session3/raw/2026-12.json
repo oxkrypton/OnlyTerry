@@ -6508,5 +6508,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164600,
+    "date": "2026-12-07T19:52:07+00:00",
+    "date_local": "2026-12-08T03:52:07+08:00",
+    "month": "2026-12",
+    "sender_id": 7719603424,
+    "text": "put彩票",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
