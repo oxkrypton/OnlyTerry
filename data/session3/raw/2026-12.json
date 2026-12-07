@@ -5108,5 +5108,33 @@
     "reply_to_msg_id": 164285,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164413,
+    "date": "2026-12-07T08:20:34+00:00",
+    "date_local": "2026-12-07T16:20:34+08:00",
+    "month": "2026-12",
+    "sender_id": 7140796678,
+    "text": "23人質詢黃仁勳，19人遭爆收過Anthropic逾120萬美元捐款...\n\n全文：\nhttps://www.storm.mg/lifestyle/11188260",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164417,
+    "date": "2026-12-07T08:49:42+00:00",
+    "date_local": "2026-12-07T16:49:42+08:00",
+    "month": "2026-12",
+    "sender_id": 5567130759,
+    "text": "短期利空 长期利多吧",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164395,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
