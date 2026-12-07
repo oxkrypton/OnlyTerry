@@ -5094,5 +5094,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164410,
+    "date": "2026-12-07T07:33:20+00:00",
+    "date_local": "2026-12-07T15:33:20+08:00",
+    "month": "2026-12",
+    "sender_id": 775433466,
+    "text": "想什麼，買就是了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164285,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
