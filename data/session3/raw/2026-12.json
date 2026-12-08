@@ -6858,5 +6858,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164730,
+    "date": "2026-12-08T13:23:04+00:00",
+    "date_local": "2026-12-08T21:23:04+08:00",
+    "month": "2026-12",
+    "sender_id": 1212282084,
+    "text": "他們猜到了 你們等著抄底，所以就下不去了 😕",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164715,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
