@@ -6830,5 +6830,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164723,
+    "date": "2026-12-08T12:41:38+00:00",
+    "date_local": "2026-12-08T20:41:38+08:00",
+    "month": "2026-12",
+    "sender_id": 1386458676,
+    "text": "同意，buy the dip",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164679,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164729,
+    "date": "2026-12-08T12:59:03+00:00",
+    "date_local": "2026-12-08T20:59:03+08:00",
+    "month": "2026-12",
+    "sender_id": 2094095449,
+    "text": "有没有人投资CNDX的？ 也是nasdaq的etf",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
