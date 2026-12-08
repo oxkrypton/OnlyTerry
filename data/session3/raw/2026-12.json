@@ -6606,5 +6606,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164663,
+    "date": "2026-12-08T06:33:12+00:00",
+    "date_local": "2026-12-08T14:33:12+08:00",
+    "month": "2026-12",
+    "sender_id": 8597926756,
+    "text": "我自己覺得美股比台股慘，連NV都可以腰斬了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164566,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164667,
+    "date": "2026-12-08T06:58:10+00:00",
+    "date_local": "2026-12-08T14:58:10+08:00",
+    "month": "2026-12",
+    "sender_id": 5340024956,
+    "text": "我的部位也是美股最慘⋯記憶體跟光通，Goog NVDA PLTR ANT 小賺",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164663,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164668,
+    "date": "2026-12-08T07:00:27+00:00",
+    "date_local": "2026-12-08T15:00:27+08:00",
+    "month": "2026-12",
+    "sender_id": 5340024956,
+    "text": "第一次持有 -50% 的股票😅",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
