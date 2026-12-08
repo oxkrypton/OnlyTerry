@@ -6872,5 +6872,33 @@
     "reply_to_msg_id": 164715,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164736,
+    "date": "2026-12-08T14:07:19+00:00",
+    "date_local": "2026-12-08T22:07:19+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "Terry 上片囉～\nhttps://www.youtube.com/watch?v=nbIrETcZNC8",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164737,
+    "date": "2026-12-08T14:07:51+00:00",
+    "date_local": "2026-12-08T22:07:51+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "SeekingAlpha 黑五優惠，只到 12/10 中午 12 點（UTC+8）\n\n7.2 折\nPremium：https://link.seekingalpha.com/2KQD1X3/4G6SHH/\nAlphaPicks：https://link.seekingalpha.com/2KQD1X3/4HKP84/\nQG & I：https://link.seekingalpha.com/2KQD1X3/4Z3MTK/\n\n6.3 折\nPremium + AlphaPick：https://link.seekingalpha.com/2KQD1X3/4JZKZP/\nPremium + QG & I：https://link.seekingalpha.com/2KQD1X3/52TFBR/\n\n5.8 折\nAlphaPick + QG & I：https://link.seekingalpha.com/2KQD1X3/51GJL6/\n\n5.5 折\nPremium + AlphaPick + QG & I：https://link.seekingalpha.com/2KQD1X3/548B3D/",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164736,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
