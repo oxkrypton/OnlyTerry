@@ -6676,5 +6676,61 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164681,
+    "date": "2026-12-08T09:09:36+00:00",
+    "date_local": "2026-12-08T17:09:36+08:00",
+    "month": "2026-12",
+    "sender_id": 6896520929,
+    "text": "tesla后面怎么看？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164683,
+    "date": "2026-12-08T09:30:08+00:00",
+    "date_local": "2026-12-08T17:30:08+08:00",
+    "month": "2026-12",
+    "sender_id": 519876522,
+    "text": "哪一家？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164668,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164684,
+    "date": "2026-12-08T09:57:58+00:00",
+    "date_local": "2026-12-08T17:57:58+08:00",
+    "month": "2026-12",
+    "sender_id": 8374464014,
+    "text": "現在基本上所有中國官媒都瘋狂狙擊Jensen Huang, 目的基本上明確就是要影響美國AI 發展。但有趣的是美國本土及民主派也是同一方向。如果美國真的向停止或大力減漫AI 發展，那真的不知要投資甚麼好了😂",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164685,
+    "date": "2026-12-08T09:59:35+00:00",
+    "date_local": "2026-12-08T17:59:35+08:00",
+    "month": "2026-12",
+    "sender_id": 8374464014,
+    "text": "我在想會否轉投藍營股票，像是醫療民生基建，但我又𣎴是美國人，我實在想不明為何要投資其他國家的這類sector😂",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
