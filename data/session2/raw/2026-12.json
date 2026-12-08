@@ -1552,5 +1552,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164654,
+    "date": "2026-12-08T05:22:35+00:00",
+    "date_local": "2026-12-08T13:22:35+08:00",
+    "month": "2026-12",
+    "sender_id": 1212282084,
+    "text": "連大佬們的韭菜都割完了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164651,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 164655,
+    "date": "2026-12-08T05:22:41+00:00",
+    "date_local": "2026-12-08T13:22:41+08:00",
+    "month": "2026-12",
+    "sender_id": 1212282084,
+    "text": "差不多該漲了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
