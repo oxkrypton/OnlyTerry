@@ -7320,5 +7320,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165129,
+    "date": "2026-12-09T19:02:34+00:00",
+    "date_local": "2026-12-10T03:02:34+08:00",
+    "month": "2026-12",
+    "sender_id": 8374464014,
+    "text": "0.25",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165136,
+    "date": "2026-12-09T19:37:58+00:00",
+    "date_local": "2026-12-10T03:37:58+08:00",
+    "month": "2026-12",
+    "sender_id": 7645861269,
+    "text": "25是price in了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165137,
+    "date": "2026-12-09T19:38:12+00:00",
+    "date_local": "2026-12-10T03:38:12+08:00",
+    "month": "2026-12",
+    "sender_id": 7645861269,
+    "text": "但据说27年还要再加息2-3次",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
