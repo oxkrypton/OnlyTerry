@@ -1664,5 +1664,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 164993,
+    "date": "2026-12-09T05:09:55+00:00",
+    "date_local": "2026-12-09T13:09:55+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "Terry 什麼時候會認真考慮清空，有什麼訊號出來時，被套到不行😢",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164649,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165002,
+    "date": "2026-12-09T05:47:16+00:00",
+    "date_local": "2026-12-09T13:47:16+08:00",
+    "month": "2026-12",
+    "sender_id": 1212282084,
+    "text": "看就知道你沒看Terry影片",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164993,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
