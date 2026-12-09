@@ -7068,5 +7068,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165057,
+    "date": "2026-12-09T09:36:32+00:00",
+    "date_local": "2026-12-09T17:36:32+08:00",
+    "month": "2026-12",
+    "sender_id": 5881038197,
+    "text": "好戲要開場了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165032,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165058,
+    "date": "2026-12-09T09:37:15+00:00",
+    "date_local": "2026-12-09T17:37:15+08:00",
+    "month": "2026-12",
+    "sender_id": 5881038197,
+    "text": "紅牛爆米花🍿準備好了就等著看大戲",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
