@@ -7418,5 +7418,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165189,
+    "date": "2026-12-10T02:32:18+00:00",
+    "date_local": "2026-12-10T10:32:18+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "可惜没现金喽",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165174,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165190,
+    "date": "2026-12-10T02:34:01+00:00",
+    "date_local": "2026-12-10T10:34:01+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "现在的我就像一个老男人看着年轻女人",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
