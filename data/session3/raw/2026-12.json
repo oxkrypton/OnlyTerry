@@ -8426,5 +8426,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165389,
+    "date": "2026-12-10T22:13:29+00:00",
+    "date_local": "2026-12-11T06:13:29+08:00",
+    "month": "2026-12",
+    "sender_id": 5850973886,
+    "text": "美国的政治傻逼透了！",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165398,
+    "date": "2026-12-10T22:49:40+00:00",
+    "date_local": "2026-12-11T06:49:40+08:00",
+    "month": "2026-12",
+    "sender_id": 2094095449,
+    "text": "dca qqq ～",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
