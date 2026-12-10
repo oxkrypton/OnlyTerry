@@ -7558,5 +7558,47 @@
     "reply_to_msg_id": 165285,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165297,
+    "date": "2026-12-10T14:37:14+00:00",
+    "date_local": "2026-12-10T22:37:14+08:00",
+    "month": "2026-12",
+    "sender_id": 7926879888,
+    "text": "TSM 怎麼了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165298,
+    "date": "2026-12-10T14:57:14+00:00",
+    "date_local": "2026-12-10T22:57:14+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "ant 要直衝300嗎",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165299,
+    "date": "2026-12-10T14:57:47+00:00",
+    "date_local": "2026-12-10T22:57:47+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "趁還沒被納入 直衝1000",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
