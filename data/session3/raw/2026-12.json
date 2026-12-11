@@ -8454,5 +8454,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165399,
+    "date": "2026-12-10T23:30:23+00:00",
+    "date_local": "2026-12-11T07:30:23+08:00",
+    "month": "2026-12",
+    "sender_id": 728771377,
+    "text": "请问现在12月还有这个活动吗",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 154201,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
