@@ -10008,5 +10008,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165550,
+    "date": "2026-12-11T04:01:10+00:00",
+    "date_local": "2026-12-11T12:01:10+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "mstr現在基本上被嚴重打折  Leap call 都不敢看 市場沒信心\n\n這輪最大的買家Etf和Dat 一個嚴重流出 一個嚴重折價 債務和股息壓著 飛不起來",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165553,
+    "date": "2026-12-11T04:04:20+00:00",
+    "date_local": "2026-12-11T12:04:20+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "籌碼又因為AI原因 一直流出 😷",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165547,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
