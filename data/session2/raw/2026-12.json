@@ -1790,5 +1790,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165628,
+    "date": "2026-12-11T10:55:00+00:00",
+    "date_local": "2026-12-11T18:55:00+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "🚨 Ledger 安全警報：曾用 2.6.0 以前的 Bitcoin App，從 Taproot（bc1p）地址轉出 BTC 的用戶，應將整個帳戶視為可能有風險，今天就轉移資金。\n\n▪️Nano S Plus／X／Gen5、Flex、Stax：先透過 Ledger Wallet 更新 Bitcoin App 至 2.6.0（必要時先更新 OS），再轉移資金。建議轉至裝置產生的全新助記詞錢包；至少轉至不同帳戶或 bc1q 地址。同一 Taproot 帳戶換新地址並不足夠。\n\n▪️Nano S：立即轉至原生 SegWit（bc1q）帳戶，設定足夠手續費加快確認，並停用原帳戶的 Taproot。\n\n✅ 助記詞本身不受影響；bc1q、巢狀 SegWit、傳統地址，以及只收款、從未轉出的 Taproot 帳戶不受影響。\n\n轉帳務必在裝置螢幕核對地址，避免重複使用 BTC 地址。只透過 Ledger Wallet 更新，後續以官方公告為準。任何來電、私訊或索取 24 個助記詞的「Ledger 客服」都是詐騙。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
