@@ -10918,5 +10918,19 @@
     "reply_to_msg_id": 165661,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165710,
+    "date": "2026-12-12T06:13:36+00:00",
+    "date_local": "2026-12-12T14:13:36+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "有講=沒講",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165678,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
