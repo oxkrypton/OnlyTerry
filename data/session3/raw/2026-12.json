@@ -10932,5 +10932,61 @@
     "reply_to_msg_id": 165678,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165718,
+    "date": "2026-12-12T08:04:34+00:00",
+    "date_local": "2026-12-12T16:04:34+08:00",
+    "month": "2026-12",
+    "sender_id": 7849098086,
+    "text": "又开始搞幻想了吧",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164473,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165719,
+    "date": "2026-12-12T08:14:31+00:00",
+    "date_local": "2026-12-12T16:14:31+08:00",
+    "month": "2026-12",
+    "sender_id": 8800724960,
+    "text": "哈哈哈。看来你对特斯拉是真有信心啊，拿得住才是本事。不过TSLA波动也不小，你是准备长期拿着，还是会根据行情做波段",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165703,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165720,
+    "date": "2026-12-12T08:19:02+00:00",
+    "date_local": "2026-12-12T16:19:02+08:00",
+    "month": "2026-12",
+    "sender_id": 1100104671,
+    "text": "特斯拉感覺上現在這個價位特別好❤️",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165719,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165721,
+    "date": "2026-12-12T08:46:45+00:00",
+    "date_local": "2026-12-12T16:46:45+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "我對特斯拉還是非常非常看好，雖然說沒有再繼續加倉，但是也絕對不會賣掉任何一股",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165720,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
