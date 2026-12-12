@@ -11086,5 +11086,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165745,
+    "date": "2026-12-12T16:56:14+00:00",
+    "date_local": "2026-12-13T00:56:14+08:00",
+    "month": "2026-12",
+    "sender_id": 8785021360,
+    "text": "會拿其中30%做段位",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165719,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165746,
+    "date": "2026-12-12T16:56:42+00:00",
+    "date_local": "2026-12-13T00:56:42+08:00",
+    "month": "2026-12",
+    "sender_id": 8785021360,
+    "text": "因為我沒弄cover call",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165747,
+    "date": "2026-12-12T16:57:06+00:00",
+    "date_local": "2026-12-13T00:57:06+08:00",
+    "month": "2026-12",
+    "sender_id": 8785021360,
+    "text": "沒吧",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165736,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
