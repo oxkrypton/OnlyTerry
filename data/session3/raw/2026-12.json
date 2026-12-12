@@ -11002,5 +11002,19 @@
     "reply_to_msg_id": 165721,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165726,
+    "date": "2026-12-12T10:22:10+00:00",
+    "date_local": "2026-12-12T18:22:10+08:00",
+    "month": "2026-12",
+    "sender_id": 1973033996,
+    "text": "这个世界的真相就是大部分人是注定信息隔离的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165710,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
