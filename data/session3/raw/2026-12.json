@@ -11142,5 +11142,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165752,
+    "date": "2026-12-12T19:01:48+00:00",
+    "date_local": "2026-12-13T03:01:48+08:00",
+    "month": "2026-12",
+    "sender_id": 226314961,
+    "text": "有員工可以說兩句嗎🫣🫣",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165678,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
