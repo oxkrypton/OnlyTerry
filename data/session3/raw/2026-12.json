@@ -11044,5 +11044,47 @@
     "reply_to_msg_id": 163936,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165736,
+    "date": "2026-12-12T14:06:26+00:00",
+    "date_local": "2026-12-12T22:06:26+08:00",
+    "month": "2026-12",
+    "sender_id": 1386458676,
+    "text": "今年滿手tsla or nvda 都是一樣的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165704,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165737,
+    "date": "2026-12-12T14:11:38+00:00",
+    "date_local": "2026-12-12T22:11:38+08:00",
+    "month": "2026-12",
+    "sender_id": 8244648185,
+    "text": "都沒有滿手半導體記憶體的痛😅",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165738,
+    "date": "2026-12-12T14:11:55+00:00",
+    "date_local": "2026-12-12T22:11:55+08:00",
+    "month": "2026-12",
+    "sender_id": 8244648185,
+    "text": "絆倒體",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
