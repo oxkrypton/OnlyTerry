@@ -11156,5 +11156,47 @@
     "reply_to_msg_id": 165678,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165766,
+    "date": "2026-12-12T22:29:12+00:00",
+    "date_local": "2026-12-13T06:29:12+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "我也很擔心Nvidia \n它的增長主要建立在客戶的債務上 \n現在高息+加速折舊 還是要謹慎一些",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165751,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165767,
+    "date": "2026-12-12T22:47:34+00:00",
+    "date_local": "2026-12-13T06:47:34+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "一张旗舰训练卡在商业租赁市场上从“训练溢价期”跌落至“大规模推理经济区（Inference-grade pricing）”的典型周期是 15 ~ 24 个月，对应的租金累计跌幅通常在 50% ~ 65% 之间（即降到上市初期价格的 35% ~ 50%）",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165768,
+    "date": "2026-12-12T22:52:01+00:00",
+    "date_local": "2026-12-13T06:52:01+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "雲廠商財務是基於6年線性折舊財務數據貸款  違約風險很高 Nv又做那麼多擔保",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
