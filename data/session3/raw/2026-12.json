@@ -10904,5 +10904,19 @@
     "reply_to_msg_id": 165655,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165709,
+    "date": "2026-12-12T05:16:28+00:00",
+    "date_local": "2026-12-12T13:16:28+08:00",
+    "month": "2026-12",
+    "sender_id": 1104583009,
+    "text": "然後ant 好像也跟著推了？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 165661,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
