@@ -1930,5 +1930,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165810,
+    "date": "2026-12-13T09:11:18+00:00",
+    "date_local": "2026-12-13T17:11:18+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "🟢 12/13 每日加密摘要｜回暖了，安全焦慮還在\n\n今天BTC、ETH一起翻綠，但山寨幣沒有整齊跟上。先把這段回升記下來，離全面轉強還需要更多證據。本週延續到週末的兩條主線，是退休金資金入口，以及加密安全升級。\n\n+1.42%｜$BTC 報48,221.05美元，24小時增加676.82美元。價格回升，但單靠這段漲幅，還不足以判斷安全疑慮已經消化。\n\n+1.48%｜$ETH 報1,484.31美元，24小時增加21.65美元。表現跟BTC接近，這份快照裡還看不到ETH明顯領跑。今天是週日，美國現貨ETF沒有新的正常交易日資金流，別把週末幣價上漲直接當成ETF買盤回來。\n\n🏛️ 退休金入口擴大，實際需求還要等\n\n美國勞工部本週敲定401(k)投資選擇新規，讓退休計畫受託人在評估數位資產與其他另類投資時，有更明確的規則可循。受託人仍須履行相關義務；產品何時上架、參與者配置多少，才決定這個入口能帶來多少需求。政策落地有意義，潛在資金卻還不能直接算成買盤。\n\n🚨 Cloudflare遭駭？公司已否認\n\nX上部分加密帳號本週散播Cloudflare遭駭的說法，公司已否認，表示服務正常運作。這是傳言澄清，不能寫成今天新增一宗駭客事件。密碼學研究、產品漏洞、實際失竊，需要各自的證據，別讓一張截圖把三件事混在一起。\n\n🔥 Solana追蹤抗量子工程\n\n+0.16%｜$SOL 報57.830美元，漲幅落後BTC與ETH。開發團隊先前提出2027年3月推進抗量子資產安全保護的目標，但目標時程還需要測試與部署成果支撐。這類升級牽涉簽章、錢包與生態相容性，工程進度比口號更有資訊量。\n\n⚪ 盤面仍有分歧\n\n$DOGE上漲2.14%，報0.04878美元；$ADA下跌0.22%，報0.12508美元。幾個綠色報價，還不能直接延伸成全面alt season。\n\n行情時間為12月13日09:00 UTC，均為即時價格與24小時變動，並非收盤價。\n\nhttps://www.alphalab.site/2026-12-13-daily-crypto-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165814,
+    "date": "2026-12-13T09:34:35+00:00",
+    "date_local": "2026-12-13T17:34:35+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab 交易策略截至 12/13，BTC 三方力道實盤帳戶淨值增加約 40.58%（從 5,000 到 7,045USDT）🙂 \n\n如果你想知道怎麼使用，歡迎加入～\n\nAlphaLab 交易策略\nhttps://www.alphalab.site/category/crypto/trading\n\nTerry | OKX 邀請碼\nhttps://hackbear.tv/okx\n\nAlphalab | OKX LINE 社群\nhttps://reurl.cc/6X84XZ",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
