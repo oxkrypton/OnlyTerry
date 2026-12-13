@@ -1916,5 +1916,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165800,
+    "date": "2026-12-13T06:22:47+00:00",
+    "date_local": "2026-12-13T14:22:47+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "< 每天 $50 USD 的被動收入 >\n\n現在 Bitfinex 對於台灣用戶沒辦法 KYC，但是你已經有 Bitfinex 帳號的歡應來加入 Owly，我們現在有跳槽補貼！\n\nOwly 的 iOS 跟 Android App 也即將上線～ \n\nhttps://owly.finance/?ref=terry",
+    "media": "data/session2/media/165800.jpg",
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
