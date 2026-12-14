@@ -11254,5 +11254,33 @@
     "reply_to_msg_id": 163936,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165868,
+    "date": "2026-12-14T00:35:45+00:00",
+    "date_local": "2026-12-14T08:35:45+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165869,
+    "date": "2026-12-14T00:42:44+00:00",
+    "date_local": "2026-12-14T08:42:44+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "10年 tips 真實利率 2.8 \n2027年第一季度很多國債到期 如果以這個利率roll的話 通脹感覺更壓不下去吧",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
