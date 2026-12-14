@@ -11282,5 +11282,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 165870,
+    "date": "2026-12-14T01:24:48+00:00",
+    "date_local": "2026-12-14T09:24:48+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165871,
+    "date": "2026-12-14T01:26:26+00:00",
+    "date_local": "2026-12-14T09:26:26+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "剛查：銀行準備金目前卡在3w億警戒線 又碰上報稅季 \n現在開始放水10B",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 165872,
+    "date": "2026-12-14T01:41:41+00:00",
+    "date_local": "2026-12-14T09:41:41+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "他不玩出来股灾，是不会善罢甘休的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
