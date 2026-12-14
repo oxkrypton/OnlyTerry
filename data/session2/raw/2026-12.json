@@ -2014,5 +2014,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166019,
+    "date": "2026-12-14T10:41:01+00:00",
+    "date_local": "2026-12-14T18:41:01+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "這幾天 owly 放貸引擎抓到了幾個超香利率",
+    "media": "data/session2/media/166019.jpg",
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
