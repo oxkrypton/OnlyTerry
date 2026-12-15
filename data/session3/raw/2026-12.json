@@ -13872,5 +13872,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166264,
+    "date": "2026-12-15T17:01:29+00:00",
+    "date_local": "2026-12-16T01:01:29+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "Same",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166247,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166265,
+    "date": "2026-12-15T17:11:25+00:00",
+    "date_local": "2026-12-16T01:11:25+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "債務違約=溫和通膨，他借的是自己能印的錢，不像其他國家借的是外幣，所以不存在違約，唯一區別就是金融壓抑或長期溫和通膨，有分析說可能長期維持3-3.5",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166223,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
