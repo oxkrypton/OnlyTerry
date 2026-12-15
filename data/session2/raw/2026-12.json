@@ -2070,5 +2070,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166174,
+    "date": "2026-12-15T06:00:21+00:00",
+    "date_local": "2026-12-15T14:00:21+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "✅ AlphaLab 實盤成交\nETH 三方馬丁・現貨\n開倉買入\n數量：0.036376 ETH\n成交均價：1375.35 USDT\n成交金額：50.0297316 USDT\n手續費：0.000036376 ETH\n成交時間：2026/12/15 14:00:15（台灣）\nhttps://www.alphalab.site/category/crypto/trading",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
