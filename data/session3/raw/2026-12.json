@@ -14194,5 +14194,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166296,
+    "date": "2026-12-15T22:08:07+00:00",
+    "date_local": "2026-12-16T06:08:07+08:00",
+    "month": "2026-12",
+    "sender_id": 6777107888,
+    "text": "真的跌的有夠誇張",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166304,
+    "date": "2026-12-15T22:41:48+00:00",
+    "date_local": "2026-12-16T06:41:48+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "2年期利率今天跌了 4 個基點，（-0.85）債券市場提前鎖定高利率，根本不信高利率能一直硬扛下去，即使目前預期還要加1-2次",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
