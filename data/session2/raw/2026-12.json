@@ -2112,5 +2112,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166202,
+    "date": "2026-12-15T09:11:33+00:00",
+    "date_local": "2026-12-15T17:11:33+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "🔴 12/15 加密貨幣每日摘要\n\n今天幣圈繼續縮手，BTC與ETH雙雙下挫，ETF資金也還在撤。政策端有進展，但盤面更在意的是，誰願意接住賣盤。\n\n-5.25%｜$BTC：44,545.21美元。Farside目前列出的12月14日美國現貨比特幣ETF合計淨流出2.89億美元，其中IBIT流出1.539億、FBTC流出1.154億美元，部分基金欄位仍待補齊。\n\n-7.07%｜$ETH：1,367.30美元。12月14日美國現貨以太幣ETF淨流出4,650萬美元，較前一交易日的300萬美元擴大。ETH單日跌幅比BTC多1.82個百分點，至少眼前還看不到資金明顯輪動去接以太幣。\n\n🐳 Saylor又買了，但回購更大筆\nStrategy披露，12月7日至13日再買500枚BTC，投入2,380萬美元，總持倉來到853,500枚，連續第二週加碼500枚。不過，同期回購STRC優先股花了3.072億美元，約為買幣金額的13倍；除了囤幣，公司也在花力氣管理自己的融資工具，單一企業增持無法代表整體需求轉強。\n\n📜 穩定幣申請窗口開門\n美國OCC於12月14日宣布，依GENIUS Act開始受理支付型穩定幣發行人的申請與豁免請求，並發布許可手冊。對準備進軍美國的發行商，現在有具體流程可走；接下來看誰遞件、誰獲准，以及業務能否帶來實際使用量，別急著把申請進度換算成山寨幣買盤。\n\n🚨 Dymension約37.9萬美元遭竊\n團隊在X表示，12月14日Hub漏洞使部分流動性池與帳戶中的橋接USDC、USDT及WETH遭竊。官方稱DYM、質押與RollApp資金未受影響，已啟動eIBC熔斷阻斷攻擊；完整事故報告及補救方案仍待公布，受害者資金如何處理還需要交代。\n\n👀 後續重點：ETF流出能否收斂、哪些業者申請穩定幣牌照，以及Dymension如何處理損失。今天有政策進度，也有企業買幣，但賣壓仍是盤面主旋律。\n\n🕒 價格採12月15日09:00:06 UTC即時快照，漲跌幅為24小時變化，並非收盤數字；ETF資料對應12月14日美國交易日。\n\nhttps://www.alphalab.site/2026-12-15-daily-crypto-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166208,
+    "date": "2026-12-15T09:44:58+00:00",
+    "date_local": "2026-12-15T17:44:58+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab | Pionex 於今天晚上 20:00~21:00 直播活動，主題如下：\n• 掃盤分析\n• QA問答\n\nAlphaLab × Pionex：\nhttps://hackbear.tv/pionex\n\nAlphaLab Pionex LINE ：\nhttps://reurl.cc/5X5Ldq",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": 166031,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166209,
+    "date": "2026-12-15T09:46:21+00:00",
+    "date_local": "2026-12-15T17:46:21+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "今天晚上 AlphaLab & OKX 有公開課程，如果你想了解「基礎技術分析課程」，請別錯過～ 🤗\n\n• Terry | OKX 邀請碼：https://hackbear.tv/okx\n• AlphaLab | OKX Line：https://reurl.cc/6X84XZ",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": 163760,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
