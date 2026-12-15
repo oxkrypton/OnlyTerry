@@ -13340,5 +13340,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166128,
+    "date": "2026-12-15T01:39:11+00:00",
+    "date_local": "2026-12-15T09:39:11+08:00",
+    "month": "2026-12",
+    "sender_id": 5340024956,
+    "text": "甲骨文估值被砍那麼低了 \n股價像小公司一樣\n應該能撿一點 佈局吧⋯",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166129,
+    "date": "2026-12-15T01:47:34+00:00",
+    "date_local": "2026-12-15T09:47:34+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "不知道市场在跌什么，好像只有AMZN配得上建数据中心",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166128,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
