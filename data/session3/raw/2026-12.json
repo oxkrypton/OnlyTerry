@@ -14782,5 +14782,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166379,
+    "date": "2026-12-16T07:00:30+00:00",
+    "date_local": "2026-12-16T15:00:30+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "夜盤前10高成交量的6只是晶片股，​​排名第一NV，美元指數這麼高的情況下，基本上全是割肉盤（高利率透過美元匯率強平海外倉位）",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": 14379235447634241,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166380,
+    "date": "2026-12-16T07:00:31+00:00",
+    "date_local": "2026-12-16T15:00:31+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": 14379235447634241,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
