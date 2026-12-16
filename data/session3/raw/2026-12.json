@@ -14866,5 +14866,61 @@
     "reply_to_msg_id": 163936,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166391,
+    "date": "2026-12-16T08:50:46+00:00",
+    "date_local": "2026-12-16T16:50:46+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "被利率和匯率雙殺了；\n1、高利率殺美股估值，下跌引起margin call；\n2、DXY美元指數因為高利率上漲，引起韓幣抵押資產貶值，又引起margin call",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166383,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166392,
+    "date": "2026-12-16T08:53:23+00:00",
+    "date_local": "2026-12-16T16:53:23+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "石油美元基本上變成晶片美元了，之前德意志銀行專門有個文章分析這個狀況",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166393,
+    "date": "2026-12-16T08:55:49+00:00",
+    "date_local": "2026-12-16T16:55:49+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166394,
+    "date": "2026-12-16T08:56:01+00:00",
+    "date_local": "2026-12-16T16:56:01+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "https://finance.biggo.com/news/10e57b27-5aad-42d9-a266-a3845d3b21db",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
