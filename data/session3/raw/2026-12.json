@@ -14754,5 +14754,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166353,
+    "date": "2026-12-16T03:02:55+00:00",
+    "date_local": "2026-12-16T11:02:55+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "群組沒有買PURR的嗎，hyperliquid降維打擊coinbase和binance的存在，極度輕資產，回​​購，無債，無高股息優先股",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166354,
+    "date": "2026-12-16T03:03:39+00:00",
+    "date_local": "2026-12-16T11:03:39+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
