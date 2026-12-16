@@ -14753,7 +14753,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 166353,
@@ -14781,7 +14781,7 @@
     "grouped_id": null,
     "reply_to_msg_id": null,
     "reply_quote": null,
-    "deleted": false
+    "deleted": true
   },
   {
     "id": 166379,
@@ -14808,6 +14808,62 @@
     "media_type": "photo",
     "grouped_id": 14379235447634241,
     "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166381,
+    "date": "2026-12-16T07:18:48+00:00",
+    "date_local": "2026-12-16T15:18:48+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "估計玩家大多是韓國資金，他們太喜歡玩晶片股並且喜歡soxl soxs",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166382,
+    "date": "2026-12-16T07:38:06+00:00",
+    "date_local": "2026-12-16T15:38:06+08:00",
+    "month": "2026-12",
+    "sender_id": 473298942,
+    "text": "10 月至 11 月买盘强劲：2026 年 10 月 20 日至 11 月 19 日期间，韩国散户对 SOXL 净买入约 18.5 亿美元，居同期海外股票及基金净买入首位；11 月下旬美股半导体震荡时，SOXL 整体资金流入也明显放大，南韩散户仍是重要买盘来源之一",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166381,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166383,
+    "date": "2026-12-16T07:43:05+00:00",
+    "date_local": "2026-12-16T15:43:05+08:00",
+    "month": "2026-12",
+    "sender_id": 473298942,
+    "text": "南韓證券集中保管機構17日公布數據顯示，8月17日至11月16日短短3個月，南韓投資人淨買進美國3倍槓桿半導體ETF「SOXL」高達38.07億美元，約合5.1兆韓元（約新台幣1261億元），高居同期美股淨買進排行榜冠軍。\n截至16日，南韓投資人持有SOXL部位市值已達57.76億美元，原報導指出，約占該ETF整體資產規模的33%，顯示南韓資金對美國半導體行情的押注程度相當驚人。\n除了SOXL，南韓散戶也積極搶進其他高槓桿商品。近3個月追蹤那斯達克100指數每日2倍報酬的QLD，獲淨買進7.30億美元，排名第4；追求那斯達克100指數每日3倍報酬的TQQQ，淨買進5.10億美元；提供南韓股市3倍曝險的KORU，也吸引2.41億美元資金。\n然而，南韓投資人瘋買槓桿商品的代價已逐漸浮現。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166384,
+    "date": "2026-12-16T07:50:18+00:00",
+    "date_local": "2026-12-16T15:50:18+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "有填寫問卷的朋友，記得確認一下信箱、垃圾信件夾喔 🤟",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 163936,
     "reply_quote": null,
     "deleted": false
   }
