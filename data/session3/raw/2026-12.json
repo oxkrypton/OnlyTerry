@@ -14586,5 +14586,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166341,
+    "date": "2026-12-16T01:28:34+00:00",
+    "date_local": "2026-12-16T09:28:34+08:00",
+    "month": "2026-12",
+    "sender_id": 5265110587,
+    "text": "想請問有人買越南或印度的指數型股票嗎 最近在想要不要分散一點去其他地方",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166342,
+    "date": "2026-12-16T01:53:44+00:00",
+    "date_local": "2026-12-16T09:53:44+08:00",
+    "month": "2026-12",
+    "sender_id": 5294771948,
+    "text": "分散去哪里都没用吧 如果美股大盘都是这样的情况 其他地方大概也不好过",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
