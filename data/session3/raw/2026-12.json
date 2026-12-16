@@ -14936,5 +14936,61 @@
     "reply_to_msg_id": 166383,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166426,
+    "date": "2026-12-16T12:13:17+00:00",
+    "date_local": "2026-12-16T20:13:17+08:00",
+    "month": "2026-12",
+    "sender_id": 5059105151,
+    "text": "請問各位大神 QQQ跟QQQM差在持有成本 那為什麼要買QQQ呢 是因為比較沒有滑價問題嗎🙏",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166427,
+    "date": "2026-12-16T12:19:15+00:00",
+    "date_local": "2026-12-16T20:19:15+08:00",
+    "month": "2026-12",
+    "sender_id": 944701424,
+    "text": "流动性",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166426,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166429,
+    "date": "2026-12-16T12:42:43+00:00",
+    "date_local": "2026-12-16T20:42:43+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "買ant才是王道 50%了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166430,
+    "date": "2026-12-16T12:59:09+00:00",
+    "date_local": "2026-12-16T20:59:09+08:00",
+    "month": "2026-12",
+    "sender_id": 7956259429,
+    "text": "现在入手吗？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
