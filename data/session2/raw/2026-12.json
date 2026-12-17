@@ -2266,5 +2266,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166588,
+    "date": "2026-12-17T12:57:44+00:00",
+    "date_local": "2026-12-17T20:57:44+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "今天晚上 AlphaLab & OKX 有VIP課程，如果你想了解「支撐壓力與斐波那契」，請別錯過～ 🤗\n\n• Terry | OKX 邀請碼：https://hackbear.tv/okx\n• AlphaLab | OKX Line：https://reurl.cc/6X84XZ",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": 163760,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
