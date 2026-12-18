@@ -17330,5 +17330,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166762,
+    "date": "2026-12-18T01:11:00+00:00",
+    "date_local": "2026-12-18T09:11:00+08:00",
+    "month": "2026-12",
+    "sender_id": 842222207,
+    "text": "想請教一下，這個call delta應該0.3+ 不會太進取易被exercised嗎，還是背後有什麼想法的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166651,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
