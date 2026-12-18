@@ -17624,5 +17624,19 @@
     "reply_to_msg_id": 166762,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166855,
+    "date": "2026-12-18T15:00:36+00:00",
+    "date_local": "2026-12-18T23:00:36+08:00",
+    "month": "2026-12",
+    "sender_id": 709913657,
+    "text": "主要季度增速一路從 ~75% 降到 31%、17%，現在下季度預計大概 7%，而利潤維持87%，符合投行認為記憶體見頂的預期；\n\n在revenue放緩，利潤見頂，只要利潤率下降，那就會影響財報，現在股價就是在反應這點",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166792,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
