@@ -17596,5 +17596,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166846,
+    "date": "2026-12-18T11:51:58+00:00",
+    "date_local": "2026-12-18T19:51:58+08:00",
+    "month": "2026-12",
+    "sender_id": 8207307692,
+    "text": "炒股没有不专业的 都是老韭菜成精",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166806,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166847,
+    "date": "2026-12-18T11:57:26+00:00",
+    "date_local": "2026-12-18T19:57:26+08:00",
+    "month": "2026-12",
+    "sender_id": 8207307692,
+    "text": "它是賣方策略中相當常見的「平衡點」。你擔心的「容易被 exercised」，在實際運作中發生的機率遠比想像中低。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166762,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
