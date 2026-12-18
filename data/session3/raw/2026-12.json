@@ -17554,5 +17554,47 @@
     "reply_to_msg_id": 166792,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166806,
+    "date": "2026-12-18T08:34:20+00:00",
+    "date_local": "2026-12-18T16:34:20+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "请问您是业内人士吗",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166794,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166807,
+    "date": "2026-12-18T08:35:25+00:00",
+    "date_local": "2026-12-18T16:35:25+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "不是 但很多公開報告都有寫到這個趨勢\n你可以問問AI\n忘記大摩還是小摩的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 166806,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166808,
+    "date": "2026-12-18T08:36:28+00:00",
+    "date_local": "2026-12-18T16:36:28+08:00",
+    "month": "2026-12",
+    "sender_id": 9007071083,
+    "text": "前一陣子就是在跌這個\n股價甚至反映到2028去了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
