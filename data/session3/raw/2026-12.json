@@ -17834,5 +17834,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166885,
+    "date": "2026-12-18T18:04:20+00:00",
+    "date_local": "2026-12-19T02:04:20+08:00",
+    "month": "2026-12",
+    "sender_id": 6777107888,
+    "text": "還沒買的現在買入BTC還行啦，已經配置的就不好說嘍",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
