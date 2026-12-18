@@ -2406,5 +2406,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166891,
+    "date": "2026-12-18T22:32:24+00:00",
+    "date_local": "2026-12-19T06:32:24+08:00",
+    "month": "2026-12",
+    "sender_id": 8896143673,
+    "text": "Terry感觉肯定不信？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 164034,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166892,
+    "date": "2026-12-18T22:53:54+00:00",
+    "date_local": "2026-12-19T06:53:54+08:00",
+    "month": "2026-12",
+    "sender_id": 7790057236,
+    "text": "不一定，他可能信，但不在乎，因为仓位太小",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
