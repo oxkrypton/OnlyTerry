@@ -2728,5 +2728,61 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167017,
+    "date": "2026-12-20T14:03:54+00:00",
+    "date_local": "2026-12-20T22:03:54+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "送聖誕節禮物囉！ etherfi 新用戶聖誕刷卡金最高 🎄🎄🎄（台灣時間 1/9 早上 7:59 截止）\n\n- 我的禮物碼限 100 名，先到先得\n- 金額看你身分驗證的地區。假設是 $20，存 $20、刷 $20，就能解鎖 $20 刷卡金\n\n1️⃣ 用我的連結註冊 etherfi：https://hackbear.tv/etherfi\n用 App 註冊的話，點「Have a referral code?」手動填推薦碼 terry。註冊完先別做身分驗證！\n\n2️⃣ 先填禮物碼 JOLLY9UDZU69C，再做身分驗證\n到 App 的 Promotions → 聖誕活動頁輸入禮物碼。要在註冊 7 天內、活動截止前填好，驗證完就不能補了。\n\n3️⃣ 註冊 14 天內完成驗證、入金和刷卡\n看 App 顯示的金額，存入同樣的金額，再用 etherfi 卡刷掉。解鎖後記得在 30 天內把刷卡金用完。\n\n- 台灣、香港、泰國、拉丁美洲及多數其他適用地區：最高 $20\n- 美國、加拿大、歐洲：最高 $40\n- 中東、新加坡：最高 $100",
+    "media": "data/session2/media/167017.jpg",
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167019,
+    "date": "2026-12-20T14:48:05+00:00",
+    "date_local": "2026-12-20T22:48:05+08:00",
+    "month": "2026-12",
+    "sender_id": 1314580739,
+    "text": "回饋是不是改到剩2% 跟回饋變成他們家代幣",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167017,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167020,
+    "date": "2026-12-20T14:51:36+00:00",
+    "date_local": "2026-12-20T22:51:36+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "根據官網，目前是 8 January 2027 會改成新的回饋方案，Core 除了特定 cateogry 之外，是2%",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167019,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167021,
+    "date": "2026-12-20T14:52:01+00:00",
+    "date_local": "2026-12-20T22:52:01+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "所以趁現在還有半個多月可以刷3%",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
