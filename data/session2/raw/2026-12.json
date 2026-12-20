@@ -2616,5 +2616,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 166987,
+    "date": "2026-12-20T02:45:08+00:00",
+    "date_local": "2026-12-20T10:45:08+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "昨天好誇張😂",
+    "media": "data/session2/media/166987.jpg",
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 166988,
+    "date": "2026-12-20T02:45:20+00:00",
+    "date_local": "2026-12-20T10:45:20+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "當然這種應該也不是天天都有",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
