@@ -18240,5 +18240,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167069,
+    "date": "2026-12-21T01:48:53+00:00",
+    "date_local": "2026-12-21T09:48:53+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "Colorado不错",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167028,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
