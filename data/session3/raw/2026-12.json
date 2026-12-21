@@ -18632,5 +18632,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167159,
+    "date": "2026-12-21T21:00:55+00:00",
+    "date_local": "2026-12-22T05:00:55+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167160,
+    "date": "2026-12-21T21:01:53+00:00",
+    "date_local": "2026-12-22T05:01:53+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "AI 與算力的橫向並發擴張—吞噬原本屬於人類的線性工作位移—轉折點",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167161,
+    "date": "2026-12-21T21:05:13+00:00",
+    "date_local": "2026-12-22T05:05:13+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "以後沒有agent的線性打工人=單細胞動物，對抗不了財富的稀釋",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
