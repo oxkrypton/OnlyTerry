@@ -18366,5 +18366,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167106,
+    "date": "2026-12-21T09:41:55+00:00",
+    "date_local": "2026-12-21T17:41:55+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "why you are so mean to Dario？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167090,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167107,
+    "date": "2026-12-21T09:42:44+00:00",
+    "date_local": "2026-12-21T17:42:44+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "ant 的确短期涨太多了，我已经不持仓了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167108,
+    "date": "2026-12-21T09:43:13+00:00",
+    "date_local": "2026-12-21T17:43:13+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "但是短期顶在哪里不好说",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
