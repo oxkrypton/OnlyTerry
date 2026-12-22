@@ -18674,5 +18674,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167185,
+    "date": "2026-12-21T23:12:06+00:00",
+    "date_local": "2026-12-22T07:12:06+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "📊 今日市場速覽\n🟢 ▲ S&P 500｜7,349.16｜+0.66%\n🟢 ▲ NASDAQ 100｜27,897.92｜+0.26%\n🟢 ▲ Dow Jones｜49,799.83｜+0.45%\n🟢 ▲ Russell 2000｜2,695.66｜+0.32%\n\n🎯 每日核心追蹤\n🔴 ▼ $TSLA｜$391.54｜-0.46%\n🟢 ▲ $NVDA｜$141.44｜+0.16%\n🟢 ▲ $PLTR｜$207.04｜+1.36%\n\n📊 12/21 美股｜聖誕短週開紅盤，標普連四漲，晶片股漲跌互見。美國 10 年期公債殖利率升至 5.01%，接下來看美東週三公布的 11 月 PCE，週四提早收盤、週五休市。\n\n🟢 $ASTS +16.75%，收 32.830 美元。美國三大電信商合資公司原則上選定 AST SpaceMobile 為首家衛星直連夥伴，正式協議仍待簽署。\n🟢 $AMZN +1.98%，收 269.62 美元。亞馬遜與 Vistra 簽下 20 年核電合約，鎖定既有電廠 1,872 MW 容量，另評估增建新反應爐。\n🔴 $ANT 約 -4.2%。Anthropic 納入那斯達克 100 首日收黑，中止連六漲。\n🟢 $CARS 約 +32%。Capital One 同意以每股 17 美元現金收購 Cars.com，把車貸預審接進選車流程。\n🔴 $VKTX -27.72%，收 28.030 美元。AbbVie 取得 Raynovent 減重藥授權，市場對 Viking 的併購押注降溫。\n\nhttps://www.alphalab.site/2026-12-21-daily-market-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
