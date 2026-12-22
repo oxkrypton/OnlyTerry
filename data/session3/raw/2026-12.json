@@ -18828,5 +18828,61 @@
     "reply_to_msg_id": 167224,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167257,
+    "date": "2026-12-22T07:07:12+00:00",
+    "date_local": "2026-12-22T15:07:12+08:00",
+    "month": "2026-12",
+    "sender_id": 1138069369,
+    "text": "nvda的护城河会被openai攻破吗",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167258,
+    "date": "2026-12-22T07:09:24+00:00",
+    "date_local": "2026-12-22T15:09:24+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "CUDA嗎，時間問題吧，物理的比軟體應該可以多檔個幾年",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167259,
+    "date": "2026-12-22T07:18:22+00:00",
+    "date_local": "2026-12-22T15:18:22+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab × IBKR 年底加碼活動來啦！\n\n上次沒跟到的朋友，這次符合活動資格的 IBKR 新用戶，一樣可以額外獲得 50 美元獎勵！\n\n活動表單於 2027/1/5 截止，有興趣的朋友記得把握時間～\n\n活動詳情及報名表單",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": 167155,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167263,
+    "date": "2026-12-22T07:51:45+00:00",
+    "date_local": "2026-12-22T15:51:45+08:00",
+    "month": "2026-12",
+    "sender_id": 626055684,
+    "text": "暫時想像不了 Elon 形容的沒有金錢的世界🧐",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
