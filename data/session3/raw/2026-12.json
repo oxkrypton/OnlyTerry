@@ -18688,5 +18688,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167223,
+    "date": "2026-12-22T05:57:24+00:00",
+    "date_local": "2026-12-22T13:57:24+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "沒辦法避免的趨勢",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167161,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167224,
+    "date": "2026-12-22T05:58:02+00:00",
+    "date_local": "2026-12-22T13:58:02+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "未來人類工作都會變成興趣，大概就剩下資產管理",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
