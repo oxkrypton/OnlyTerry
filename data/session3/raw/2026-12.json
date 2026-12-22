@@ -18884,5 +18884,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167272,
+    "date": "2026-12-22T08:20:02+00:00",
+    "date_local": "2026-12-22T16:20:02+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "货币依然会存在，只是能批量生产的商品会极度的丰富，甚至政府免费发放，人类还需要工作，但是基于你的兴趣，但是不工作也饿不死，做一个酒囊饭袋也挺好。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167263,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167273,
+    "date": "2026-12-22T08:30:57+00:00",
+    "date_local": "2026-12-22T16:30:57+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "上個月的活動大部分群友應該已經收到 $50 USD 了，還沒有收到的可以聯繫 Allen:\nallen.alphalab@gmail.com\n\n另外注意，小心詐騙！群組嚴禁私訊。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167259,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167281,
+    "date": "2026-12-22T08:51:19+00:00",
+    "date_local": "2026-12-22T16:51:19+08:00",
+    "month": "2026-12",
+    "sender_id": 1823953094,
+    "text": "搞不好明后年就能看到 CUDA 的护城河明显松动。说到底，CUDA 最深的护城河是人类开发者十几年攒下来的学习成本和生态惯性。但对 AI 来说，调用 CUDA 还是自己重新写一套底层开发工具，并没有什么太大的区别。\n\n最重要的是，既然写代码这件事本身都在被 AI 接管，一个为了让人好用而建立的软件生态，存在意义和价值又还能有多少呢？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167258,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
