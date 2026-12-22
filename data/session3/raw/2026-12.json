@@ -19080,5 +19080,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167354,
+    "date": "2026-12-22T15:05:37+00:00",
+    "date_local": "2026-12-22T23:05:37+08:00",
+    "month": "2026-12",
+    "sender_id": 7943744869,
+    "text": "看着别人一波赚几倍，太心动了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167365,
+    "date": "2026-12-22T15:44:48+00:00",
+    "date_local": "2026-12-22T23:44:48+08:00",
+    "month": "2026-12",
+    "sender_id": 1138069369,
+    "text": "真是打不死的蟑螂😅",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167367,
+    "date": "2026-12-22T16:00:08+00:00",
+    "date_local": "2026-12-23T00:00:08+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "⚠️ 例行防詐騙宣導 ⚠️\n🚨 群組嚴禁私訊組員 🚨\n* 所有收到的私訊都是釣魚詐騙。不要理會，馬上截圖回報 「詐騙舉報」 版\n* 假裝閒聊 -> 全都是詐騙，不要當下一個受害者\n* Terry，管理員 -> 絕對不會主動私訊任何人",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
