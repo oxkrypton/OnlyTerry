@@ -19136,5 +19136,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167388,
+    "date": "2026-12-22T19:58:07+00:00",
+    "date_local": "2026-12-23T03:58:07+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": 14383755903427481,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167389,
+    "date": "2026-12-22T19:58:08+00:00",
+    "date_local": "2026-12-23T03:58:08+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": 14383755903427481,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167390,
+    "date": "2026-12-22T19:59:33+00:00",
+    "date_local": "2026-12-23T03:59:33+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "14-15w 彩票倉 MSTR 2028 20倍不過分吧",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
