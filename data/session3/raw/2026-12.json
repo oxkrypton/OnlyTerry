@@ -19654,5 +19654,47 @@
     "reply_to_msg_id": 167344,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167546,
+    "date": "2026-12-23T14:15:45+00:00",
+    "date_local": "2026-12-23T22:15:45+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "11月核心PCE物价指数环比上涨0.25%（年化增幅为3%），推动12个月同比涨幅升至3.4%，创下三年来的新高。\n\n剔除住房的核心服务价格再次录得强劲月度涨幅\n\n核心商品：-0.03%（同比2.4%）\n住房：+0.25%（同比3.4%）\n剔除住房的核心服务：+0.36%（同比3.8%）",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167547,
+    "date": "2026-12-23T14:15:57+00:00",
+    "date_local": "2026-12-23T22:15:57+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "继续回调，继续加息",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167551,
+    "date": "2026-12-23T14:56:29+00:00",
+    "date_local": "2026-12-23T22:56:29+08:00",
+    "month": "2026-12",
+    "sender_id": 8628025959,
+    "text": "ant 準備成神 世界第一",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
