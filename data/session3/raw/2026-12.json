@@ -20018,5 +20018,61 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167583,
+    "date": "2026-12-23T21:31:14+00:00",
+    "date_local": "2026-12-24T05:31:14+08:00",
+    "month": "2026-12",
+    "sender_id": 5937245817,
+    "text": "是的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167577,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167584,
+    "date": "2026-12-23T21:33:00+00:00",
+    "date_local": "2026-12-24T05:33:00+08:00",
+    "month": "2026-12",
+    "sender_id": 5937245817,
+    "text": "michael burry前些天说想做空ant有部分原因就是因为ant现在流通股只有8%，把2万亿美元的巨头玩成了小盘妖股",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167585,
+    "date": "2026-12-23T21:34:21+00:00",
+    "date_local": "2026-12-24T05:34:21+08:00",
+    "month": "2026-12",
+    "sender_id": 5937245817,
+    "text": "现在oag三家ai都做的挺好的，没道理ant股价就能涨这么多，但是google还是震荡",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167590,
+    "date": "2026-12-23T21:50:31+00:00",
+    "date_local": "2026-12-24T05:50:31+08:00",
+    "month": "2026-12",
+    "sender_id": 5937245817,
+    "text": "很多人可能根本没意识到这点，ant和meta市值差不多，但是ant现在的流通股差不多只相当于meta的10%",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
