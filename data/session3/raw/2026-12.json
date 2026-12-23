@@ -19640,5 +19640,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167481,
+    "date": "2026-12-23T06:00:33+00:00",
+    "date_local": "2026-12-23T14:00:33+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "辦新註冊的帳號就可以參加活動喔",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167344,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
