@@ -20074,5 +20074,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167602,
+    "date": "2026-12-23T23:12:47+00:00",
+    "date_local": "2026-12-24T07:12:47+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "📊 今日市場速覽\n🟢 ▲ S&P 500｜7,378.44｜+0.82%\n🟢 ▲ NASDAQ 100｜27,865.04｜+1.22%\n🟢 ▲ Dow Jones｜50,106.46｜+0.65%\n🟢 ▲ Russell 2000｜2,688.78｜+0.45%\n\n🎯 每日核心追蹤\n🟢 ▲ $TSLA｜$394.02｜+0.47%\n🟢 ▲ $NVDA｜$140.81｜+4.36%\n🟢 ▲ $PLTR｜$207.83｜+1.01%\n\n🟢 晶片股帶動美股反彈。美中貿易休戰延至 2027 年 7 月 10 日，川普尚未簽署先進晶片出口法案。美國 11 月核心 PCE 年增 3.4%，市場加碼押注明年升息。紐交所 12/24 美東下午 1 點提前收盤，12/25 休市。\n\n🔹 $NVDA｜SpaceX 據報可能在 2027 年採購約 2,500 億美元的輝達晶片。若落地，約占輝達明年預估營收的三分之一。\n▲ $CRWV +6.64%｜Altimeter 透露重新建立部位。CoreWeave 本週也披露將分階段投入逾 61 億美元，擴建密西西比州資料中心。\n▲ $SPCX +3.03%｜公司披露在烏克蘭發現大規模未經授權的 Starlink 無人機用途，其中不少使用零售終端。\n🔹 $CMPS｜FDA 受理 COMP360 新藥申請並給予優先審查，正式目標是明年 7 月上旬，也可能提前決定。\n⚡ $SA +14.54%｜卑詩省重新認定 KSM 金銅礦已在期限前實質開工，保住環評證書，全面施工仍待其他許可與諮詢。\n\nhttps://www.alphalab.site/2026-12-23-daily-market-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167604,
+    "date": "2026-12-24T00:00:06+00:00",
+    "date_local": "2026-12-24T08:00:06+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "⚠️ 例行防詐騙宣導 ⚠️\n🚨 群組嚴禁私訊組員 🚨\n* 所有收到的私訊都是釣魚詐騙。不要理會，馬上截圖回報 「詐騙舉報」 版\n* 假裝閒聊 -> 全都是詐騙，不要當下一個受害者\n* Terry，管理員 -> 絕對不會主動私訊任何人",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
