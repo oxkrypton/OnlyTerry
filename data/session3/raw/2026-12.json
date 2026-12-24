@@ -20102,5 +20102,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167681,
+    "date": "2026-12-24T10:29:19+00:00",
+    "date_local": "2026-12-24T18:29:19+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "AlphaLab × IBKR 年底加碼活動來啦！\n\n上次沒跟到的朋友，這次符合活動資格的 IBKR 新用戶，一樣可以額外獲得 50 美元獎勵！🤟\n\n活動表單於 2027/1/5 截止，有興趣的朋友記得把握時間～\n\n活動詳情及報名表單",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
