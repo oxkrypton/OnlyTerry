@@ -20116,5 +20116,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167691,
+    "date": "2026-12-24T13:06:48+00:00",
+    "date_local": "2026-12-24T21:06:48+08:00",
+    "month": "2026-12",
+    "sender_id": 1104583009,
+    "text": "有專門空他的標的嗎",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167090,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
