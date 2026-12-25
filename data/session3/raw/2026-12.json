@@ -20508,5 +20508,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 167816,
+    "date": "2026-12-25T03:47:11+00:00",
+    "date_local": "2026-12-25T11:47:11+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "各位 AlphaLab 的群友們，聖誕節快樂！",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 167820,
+    "date": "2026-12-25T04:00:05+00:00",
+    "date_local": "2026-12-25T12:00:05+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "⚠️ 例行防詐騙宣導 ⚠️\n🚨 群組嚴禁私訊組員 🚨\n* 所有收到的私訊都是釣魚詐騙。不要理會，馬上截圖回報 「詐騙舉報」 版\n* 假裝閒聊 -> 全都是詐騙，不要當下一個受害者\n* Terry，管理員 -> 絕對不會主動私訊任何人",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
