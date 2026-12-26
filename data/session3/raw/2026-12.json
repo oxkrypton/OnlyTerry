@@ -21376,5 +21376,19 @@
     "reply_to_msg_id": 167155,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168047,
+    "date": "2026-12-26T16:30:03+00:00",
+    "date_local": "2026-12-27T00:30:03+08:00",
+    "month": "2026-12",
+    "sender_id": 7936608078,
+    "text": "平时还是用机场比较多，方便省事，不用自己折腾，自己搭节点也可以，就是感觉维护起来有点麻烦，主要还是看哪个稳定、用着顺手吧😂",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168010,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
