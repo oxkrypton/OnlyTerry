@@ -22146,5 +22146,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168159,
+    "date": "2026-12-27T22:31:42+00:00",
+    "date_local": "2026-12-28T06:31:42+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "閉源模型針對目前的大眾消費市場有明顯成本優勢，你自己部署不如訂閱便宜\n\n目前支持開源模型發展的那個消費群體還沒長起來（安全需求，成本攤薄的企業），目前連拐點在哪裡還不知道",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168162,
+    "date": "2026-12-27T22:40:09+00:00",
+    "date_local": "2026-12-28T06:40:09+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "只要顯示卡價格還很高，顯示卡產業還沒出現平價化，開源是不會成氣候的，又要硬體產業業績好股價漲，又要開源趕超閉源模型，本身是矛盾的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168163,
+    "date": "2026-12-27T22:48:08+00:00",
+    "date_local": "2026-12-28T06:48:08+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "等到nvda股價退化到和基礎設施股票一樣的時候，也許開源會繁榮，Jensen這樣做就像特朗普一樣，既要貿易順差又要美元霸權，本身也是矛盾的，只能說明他們只是轉折點時期的過渡人物，真正的秩序建立者還沒出現",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168134,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
