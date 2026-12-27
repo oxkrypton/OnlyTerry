@@ -3288,5 +3288,33 @@
     "reply_to_msg_id": 167017,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168112,
+    "date": "2026-12-27T04:13:28+00:00",
+    "date_local": "2026-12-27T12:13:28+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "雖然 Bitfinex 今年把台灣 KYC 關掉了，但是全世界其他地區都可以加入（除了北美、日本）。我們 deploy 了最強的自適放貸引擎 🦉🦉🦉",
+    "media": "data/session2/media/168112.jpg",
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168113,
+    "date": "2026-12-27T04:14:40+00:00",
+    "date_local": "2026-12-27T12:14:40+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "歡迎 港澳 大陸 星馬 用戶加入 owly 家族 🦉🦉",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
