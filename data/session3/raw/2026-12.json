@@ -22678,5 +22678,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168268,
+    "date": "2026-12-28T18:57:45+00:00",
+    "date_local": "2026-12-29T02:57:45+08:00",
+    "month": "2026-12",
+    "sender_id": 1278596416,
+    "text": "9成號稱「開源」的模型：僅公開預訓練權重，沒公開程式碼。（假開源、僅開權）\n閉源模型：沒公開權重，沒公開程式碼。\n所以，論安全性...都不安全（沒人知道他們程式怎麼運作）\n\n頂多就是資料隱私方面，開權模型比閉源模型好。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
