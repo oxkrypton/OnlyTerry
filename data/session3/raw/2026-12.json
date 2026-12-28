@@ -22650,5 +22650,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168265,
+    "date": "2026-12-28T16:01:23+00:00",
+    "date_local": "2026-12-29T00:01:23+08:00",
+    "month": "2026-12",
+    "sender_id": 1278596416,
+    "text": "目前號稱開源的模型9成都不是「開源」只有「開權」根本無法真的知道程式碼怎麼運作，只知道權重。根本不是真的「開源」我們應該準確地稱之為「開權模型」\n\n中國的所有模型都是「開權」而已不是「開源」",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168267,
+    "date": "2026-12-28T16:37:00+00:00",
+    "date_local": "2026-12-29T00:37:00+08:00",
+    "month": "2026-12",
+    "sender_id": 1386458676,
+    "text": "所以不一定真正安全",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
