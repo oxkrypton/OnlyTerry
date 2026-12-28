@@ -22692,5 +22692,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168269,
+    "date": "2026-12-28T19:10:18+00:00",
+    "date_local": "2026-12-29T03:10:18+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "未來可能是每個人有很多幾億參數規模的小模型搭配Ant OpenAi這種大模型，其實現在來看不是很貴，但是「折騰成本」比較高",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168270,
+    "date": "2026-12-28T19:58:02+00:00",
+    "date_local": "2026-12-29T03:58:02+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "😏😏",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168271,
+    "date": "2026-12-28T19:58:39+00:00",
+    "date_local": "2026-12-29T03:58:39+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "被荨麻疹痒醒",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
