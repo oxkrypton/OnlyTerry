@@ -22384,5 +22384,61 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168236,
+    "date": "2026-12-28T12:14:04+00:00",
+    "date_local": "2026-12-28T20:14:04+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "😇😇",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168237,
+    "date": "2026-12-28T12:20:28+00:00",
+    "date_local": "2026-12-28T20:20:28+08:00",
+    "month": "2026-12",
+    "sender_id": 8620868702,
+    "text": "個人訂閱便宜，企業自己部署開源比用API便宜，SMB也是訂閱便宜，你只要沒有達到要按API付費的情況，訂閱閉源AI的性價比是最高的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168220,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168238,
+    "date": "2026-12-28T12:22:02+00:00",
+    "date_local": "2026-12-28T20:22:02+08:00",
+    "month": "2026-12",
+    "sender_id": 8620868702,
+    "text": "暴論：現在投資什麼標的都不如投資雙重國籍",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168230,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168239,
+    "date": "2026-12-28T12:22:46+00:00",
+    "date_local": "2026-12-28T20:22:46+08:00",
+    "month": "2026-12",
+    "sender_id": 8620868702,
+    "text": "不過我是雙壓，ANT和NV都是我的大持倉，等OAI上市也打算買OAI",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168237,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
