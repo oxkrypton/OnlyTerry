@@ -22188,5 +22188,61 @@
     "reply_to_msg_id": 168134,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168178,
+    "date": "2026-12-28T03:05:19+00:00",
+    "date_local": "2026-12-28T11:05:19+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "特朗普刚改口：CNN 与海峡时报最新报道，他于美东 27 日宣布不签署《2026 年出口管制现代化法案》（S. 6088），但也不会行使否决权，因此法案将在 2027 年 1 月 1 日截止后自动生效。",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168179,
+    "date": "2026-12-28T03:05:45+00:00",
+    "date_local": "2026-12-28T11:05:45+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "又要干仗了，台积电危险了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168180,
+    "date": "2026-12-28T03:06:19+00:00",
+    "date_local": "2026-12-28T11:06:19+08:00",
+    "month": "2026-12",
+    "sender_id": 6837675784,
+    "text": "川普正好不用承担任何风险了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168181,
+    "date": "2026-12-28T03:37:46+00:00",
+    "date_local": "2026-12-28T11:37:46+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "!?",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
