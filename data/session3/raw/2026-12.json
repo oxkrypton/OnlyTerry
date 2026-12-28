@@ -22272,5 +22272,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168220,
+    "date": "2026-12-28T09:45:36+00:00",
+    "date_local": "2026-12-28T17:45:36+08:00",
+    "month": "2026-12",
+    "sender_id": 8374464014,
+    "text": "閉源是應該比較貴的。開源的最大賣點就是性價比",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168159,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168221,
+    "date": "2026-12-28T09:46:21+00:00",
+    "date_local": "2026-12-28T17:46:21+08:00",
+    "month": "2026-12",
+    "sender_id": 8374464014,
+    "text": "Claude 被罵最兇就是貴大陸10倍",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168222,
+    "date": "2026-12-28T09:47:51+00:00",
+    "date_local": "2026-12-28T17:47:51+08:00",
+    "month": "2026-12",
+    "sender_id": 8374464014,
+    "text": "他們一直想做就是立法阻礙其他competitor 進入市場，而達至獨市控制價格",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
