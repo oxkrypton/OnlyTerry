@@ -22734,5 +22734,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168283,
+    "date": "2026-12-28T23:12:44+00:00",
+    "date_local": "2026-12-29T07:12:44+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "📊 今日市場速覽\n🔴 ▼ S&P 500｜7,418.97｜-0.16%\n🔴 ▼ NASDAQ 100｜27,924.64｜-0.28%\n🔴 ▼ Dow Jones｜50,481.92｜-0.11%\n🔴 ▼ Russell 2000｜2,692.19｜-0.34%\n\n🎯 每日核心追蹤\n🟢 ▲ $ASML ASML Holding｜$1,402.11｜+4.28%\n🔴 ▼ $RKLB Rocket Lab｜$54.205｜-3.96%\n🔴 ▼ $COIN Coinbase Global｜$98.080｜-3.58%\n🟢 ▲ $LRCX Lam Research｜$185.93｜+3.84%\n🔴 ▼ $HOOD Robinhood Markets｜$73.830｜-3.67%\n\n📉 12/28 美股｜四大指數小幅收低。美國打擊古巴軍事目標，航空、郵輪股承壓，對中晶片管制也牽動科技股。德州製造業產出回升，整體景氣指標卻轉負。聯準會 12 月升息一碼後，會議紀要將在台灣週四凌晨公布。\n\n🟢 $NVDA 正常盤 +0.01%。川普放行對中晶片管制法案，預計 1 月 1 日生效，將禁止向中國銷售輝達較先進的 Blackwell 晶片。\n🟢 $USAR 正常盤 +13.13%，收 6.895 美元，成交約 1.44 億股。市場重新評估中國以外的稀土供應，北京尚未公布新禁運措施。\n🔴 $SKHY 正常盤 -2.37%。SK 海力士提前量產 8 層 HBM4E，讓客戶更早拿到量產規格元件做驗證。\n🔴 $COIN 聖誕假期確認公司資金遭竊。公司表示漏洞已修補、客戶資金未受影響，最終損失仍待確認。\n🔴 $MSTR 正常盤 -3.49%。前一週出售普通股淨募 3 億美元，約八成用於回購 STRC 特別股，比特幣持倉維持 85.5 萬枚。\n\nhttps://www.alphalab.site/2026-12-28-daily-market-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
