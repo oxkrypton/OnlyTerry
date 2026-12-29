@@ -3386,5 +3386,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168307,
+    "date": "2026-12-29T04:49:50+00:00",
+    "date_local": "2026-12-29T12:49:50+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "Alphalab | Etherfi 活動：Terry 的禮物碼限量 100名，走過路過，不要錯過喔～🐳",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 167017,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
