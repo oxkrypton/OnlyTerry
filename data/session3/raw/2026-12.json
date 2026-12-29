@@ -22888,5 +22888,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168338,
+    "date": "2026-12-29T18:35:30+00:00",
+    "date_local": "2026-12-30T02:35:30+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "成本問題，影響只是名義上的，現在中國稀土主要靠走私，基本上管不住",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168339,
+    "date": "2026-12-29T18:37:55+00:00",
+    "date_local": "2026-12-30T02:37:55+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "反推一下，目前沒有出現稀土短缺本身就意味著灰色渠道佔比在增加",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168340,
+    "date": "2026-12-29T18:41:46+00:00",
+    "date_local": "2026-12-30T02:41:46+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "溫家寶還活著，這個產業的利益就不會被名義上的政策所影響",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
