@@ -22818,5 +22818,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": true
+  },
+  {
+    "id": 168326,
+    "date": "2026-12-29T10:29:39+00:00",
+    "date_local": "2026-12-29T18:29:39+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "晚上好",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168327,
+    "date": "2026-12-29T10:32:33+00:00",
+    "date_local": "2026-12-29T18:32:33+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "Naval\n@naval\n·\nJun 29, 2025\nStay healthy, get wealthy, seek truth, give love, and create beauty.",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
