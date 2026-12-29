@@ -22846,5 +22846,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168335,
+    "date": "2026-12-29T17:19:15+00:00",
+    "date_local": "2026-12-30T01:19:15+08:00",
+    "month": "2026-12",
+    "sender_id": 7645861269,
+    "text": "空一手ant",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168336,
+    "date": "2026-12-29T17:42:19+00:00",
+    "date_local": "2026-12-30T01:42:19+08:00",
+    "month": "2026-12",
+    "sender_id": 1278596416,
+    "text": "可以比較一下真正的「開源+開權」模型：OLMo、K2、Apertus、Marin、、\n貢獻度跟安全性不能相提並論。期許現在那些號稱開源的開權模型，應該要真的開源，不然就別「偷換概念」魚珠混目說自己是開源😅",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168308,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168337,
+    "date": "2026-12-29T17:51:24+00:00",
+    "date_local": "2026-12-30T01:51:24+08:00",
+    "month": "2026-12",
+    "sender_id": 1278596416,
+    "text": "最近感覺很怪川普為了稀土對中國放軟很多，記得美國兩年前就開始大力扶持稀土（MP、UUUU、USAR），怎麼感覺現在似乎更依賴中國稀土。\n\n一查發現，兩年來美國的稀土自給率不升反降（47%→33%）重稀土則一直保持0%自給率。雖輕稀土產量增加但跟不上需求，自給率越來越糟糕，可能會大幅影響美國的軍工業",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
