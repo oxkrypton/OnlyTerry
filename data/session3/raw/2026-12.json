@@ -22776,5 +22776,33 @@
     "reply_to_msg_id": 167155,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168308,
+    "date": "2026-12-29T05:35:50+00:00",
+    "date_local": "2026-12-29T13:35:50+08:00",
+    "month": "2026-12",
+    "sender_id": 8620868702,
+    "text": "其實吧，就算剛開了訓練環境，妳也沒辦法知道模型到底怎麼運作，說白了他們自己也不知道，而且就算開源了正式訓練環境，一來你可能也看不懂因果關係(現在依然沒人看得懂)，而來你就算自己復現，訓練出來的權重也不同，開放目前的訓練權重我覺得已經差不多了，Qwen給現在開源社區帶來了多少貢獻大家都知道",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168268,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168309,
+    "date": "2026-12-29T05:36:24+00:00",
+    "date_local": "2026-12-29T13:36:24+08:00",
+    "month": "2026-12",
+    "sender_id": 8620868702,
+    "text": "本地部署，資料不會到雲商家",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168261,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
