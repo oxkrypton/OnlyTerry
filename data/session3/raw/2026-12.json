@@ -23210,5 +23210,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168456,
+    "date": "2026-12-30T19:24:44+00:00",
+    "date_local": "2026-12-31T03:24:44+08:00",
+    "month": "2026-12",
+    "sender_id": 7886522387,
+    "text": "高capex，久期長，重資產的表現都不會好，像pltr這類輕資產的都不錯，Ant目前也是",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168401,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
