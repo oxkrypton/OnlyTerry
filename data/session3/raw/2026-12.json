@@ -23224,5 +23224,33 @@
     "reply_to_msg_id": 168401,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168457,
+    "date": "2026-12-30T20:13:09+00:00",
+    "date_local": "2026-12-31T04:13:09+08:00",
+    "month": "2026-12",
+    "sender_id": 7645861269,
+    "text": "nv这个价格真的是欠加仓",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168458,
+    "date": "2026-12-30T20:13:16+00:00",
+    "date_local": "2026-12-31T04:13:16+08:00",
+    "month": "2026-12",
+    "sender_id": 7645861269,
+    "text": "130挂一点",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
