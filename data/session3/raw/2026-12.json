@@ -22930,5 +22930,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168353,
+    "date": "2026-12-29T23:12:51+00:00",
+    "date_local": "2026-12-30T07:12:51+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "📊 今日市場速覽\n🔴 ▼ S&P 500｜7,393.40｜-0.34%\n🔴 ▼ NASDAQ 100｜27,755.77｜-0.60%\n🔴 ▼ Dow Jones｜50,455.94｜-0.05%\n🔴 ▼ Russell 2000｜2,686.33｜-0.22%\n\n🎯 每日核心追蹤\n🔴 ▼ $ICHR Ichor Holdings｜$27.290｜-5.37%\n🔴 ▼ $MU Micron Technology｜$712.35｜-4.54%\n🔴 ▼ $ARM Arm Holdings｜$179.79｜-3.92%\n🔴 ▼ $SKHY SK hynix｜$117.32｜-3.42%\n🔴 ▼ $RDDT Reddit｜$107.67｜-3.93%\n\n📉 12/29 美股｜晶片股拖累大盤，那斯達克 100 領跌，美國 10 年期公債殖利率升至 5.06%。對中晶片出口限制將進一步收緊，週三公布聯準會 12 月會議紀要。\n\n🟢 $IONQ 正常盤 +8.39%，收 32.050 美元。標普道瓊週一盤後宣布，IonQ 將在 1/4 開盤前納入標普中型股 400，股價先反映指數基金換股預期。\n\n🟢 $MRNA 正常盤漲約 6.9%，收 250.97 美元。疫苗專利上訴勝訴，莫德納免付最高 13 億美元追加和解款。\n\n🔴 $GOOGL 正常盤 -1.59%。Google 揭露 Gemini 測試環境遭入侵，兩款模型部分版本的程式碼遭複製，公司表示目前未見客戶或訓練資料遭存取。\n\n🔴 $TSLA 正常盤 -0.41%。美國把電子車門把手調查擴大至約 370 萬輛，案件進入工程分析。\n\n🔴 $PURR 正常盤 -8.46%，收 7.470 美元。美國法官暫停三家平台的個股永續合約核准，持有 HYPE 代幣的 Hyperliquid Strategies 股價也承壓。\n\nhttps://www.alphalab.site/2026-12-29-daily-market-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168354,
+    "date": "2026-12-30T00:00:05+00:00",
+    "date_local": "2026-12-30T08:00:05+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "⚠️ 例行防詐騙宣導 ⚠️\n🚨 群組嚴禁私訊組員 🚨\n* 所有收到的私訊都是釣魚詐騙。不要理會，馬上截圖回報 「詐騙舉報」 版\n* 假裝閒聊 -> 全都是詐騙，不要當下一個受害者\n* Terry，管理員 -> 絕對不會主動私訊任何人",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
