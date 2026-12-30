@@ -3498,5 +3498,33 @@
     "reply_to_msg_id": 168392,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168423,
+    "date": "2026-12-30T09:12:35+00:00",
+    "date_local": "2026-12-30T17:12:35+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "12/30 加密貨幣每日摘要 🌙\n\n🪙 幣價小漲，前一個美股交易日的 ETF 資金往外走。幣價取自 12/30 09:00 UTC 的即時快照，ETF 看的是 12/29 的美股交易日。\n\n+0.31%｜$BTC 報 48,782.37 美元。美國現貨 ETF 在 12/29 淨流出 1,270 萬美元，前一個交易日才淨流入 1.478 億美元，連三個交易日的流入就此中斷。\n\n+1.21%｜$ETH 報 1,577.37 美元。12/29 美國現貨 ETF 淨流出 2,000 萬美元，光貝萊德的 ETHA 就流出 2,490 萬美元，其他基金的流入抵掉了一部分。\n\n📜 美法院暫停個股永續核准。紐約聯邦法官暫停 CFTC 給 Kalshi、Coinbase Derivatives 和 Bitnomial 的核准。法官初步認為，這些無到期日的個股合約可能屬於 SEC 管的證券型交換。命令限於這三家平台的個股產品，案件還在審。\n\n📦 21shares 要收掉三檔美國 ETF。以太幣質押 TETH、Solana 質押 TSOL 和狗狗幣 TDOG 預計 2027/1/28 美股正常盤收盤後停止交易。屆時仍持有的份額，按 2/4 清算日的基金每股淨值自動兌成現金。停止交易和計算贖回金額相隔一週。\n\n🚨 Brasil Bitcoin 暫停平台存取。交易所在 X 證實錢包發生資安事件，暫停服務以便調查。Scam Sniffer 估計約有 670 萬美元的可疑轉出，遍及 15 條鏈，平台公告當時仍在追查資產。\n\n🔧 Initia 的 L1 已停運，基金會提議把 INIT 以 1:1 遷到以太坊。符合資格的資產目標在 2027 年 1 月底前開放申領，還要完成稽核與餘額核對，12/16 事件的補償也得等資金核准和到位。Unchained 在 12/29 美東中午記錄到 INIT 報 0.236 美元，24 小時跌 10.5%。有錢卡在鏈上的人，眼下最在意的是申領入口何時開。\n\nhttps://www.alphalab.site/2026-12-30-daily-crypto-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168424,
+    "date": "2026-12-30T09:16:41+00:00",
+    "date_local": "2026-12-30T17:16:41+08:00",
+    "month": "2026-12",
+    "sender_id": 9026467309,
+    "text": "我去！怎麼會有勝率這麼高的社群啊？？？🫨今天隨便跟了幾單，沒想到又翻倍了😱  @Aaswed52",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
