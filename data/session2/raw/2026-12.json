@@ -3470,5 +3470,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168392,
+    "date": "2026-12-30T04:55:22+00:00",
+    "date_local": "2026-12-30T12:55:22+08:00",
+    "month": "2026-12",
+    "sender_id": 1801190829,
+    "text": "一直都有唷，可以問一下客服～",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168341,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168393,
+    "date": "2026-12-30T04:57:10+00:00",
+    "date_local": "2026-12-30T12:57:10+08:00",
+    "month": "2026-12",
+    "sender_id": 9079838157,
+    "text": "Got it, I will check with support then!",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168392,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
