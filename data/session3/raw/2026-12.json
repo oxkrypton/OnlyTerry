@@ -22958,5 +22958,61 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168371,
+    "date": "2026-12-30T03:10:37+00:00",
+    "date_local": "2026-12-30T11:10:37+08:00",
+    "month": "2026-12",
+    "sender_id": 1823953094,
+    "text": "这些公司做的主要是轻稀土，重稀土还是主要靠中国进口。\n\n重稀土项目从审批到产量提升5-7年时间总归是要的，现在才2年左右，慢慢看吧",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168337,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168375,
+    "date": "2026-12-30T03:34:55+00:00",
+    "date_local": "2026-12-30T11:34:55+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "去中国化是必然的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168376,
+    "date": "2026-12-30T03:35:04+00:00",
+    "date_local": "2026-12-30T11:35:04+08:00",
+    "month": "2026-12",
+    "sender_id": 746378239,
+    "text": "",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168377,
+    "date": "2026-12-30T03:36:35+00:00",
+    "date_local": "2026-12-30T11:36:35+08:00",
+    "month": "2026-12",
+    "sender_id": 1601339286,
+    "text": "啥时候🉐肺癌？",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
