@@ -3456,5 +3456,19 @@
     "reply_to_msg_id": 137029,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168356,
+    "date": "2026-12-30T01:44:30+00:00",
+    "date_local": "2026-12-30T09:44:30+08:00",
+    "month": "2026-12",
+    "sender_id": 5678341267,
+    "text": "Terry 聯名卡面需要自行選擇申請，不會因為使用推薦碼而自動更換喔！\n\n可以到 ether.fi App → Cards → Add Card → Virtual，左右滑動選擇 Terry Chen 聯名卡面。若沒有顯示，再請官方客服協助確認帳戶資格喔",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
