@@ -23252,5 +23252,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168464,
+    "date": "2026-12-30T23:12:49+00:00",
+    "date_local": "2026-12-31T07:12:49+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "📊 今日市場速覽\n🔴 ▼ S&P 500｜7,331.44｜-0.84%\n🔴 ▼ NASDAQ 100｜27,555.18｜-0.72%\n🔴 ▼ Dow Jones｜49,962.51｜-0.98%\n🔴 ▼ Russell 2000｜2,645.17｜-1.53%\n\n🎯 每日核心追蹤\n🟢 ▲ $NET Cloudflare｜$417.01｜+4.90%\n🔴 ▼ $COIN Coinbase Global｜$93.300｜-3.22%\n🔴 ▼ $APLD Applied Digital｜$10.940｜-6.42%\n🟢 ▲ $DDOG Datadog｜$202.44｜+3.79%\n🟢 ▲ $CRWD CrowdStrike Holdings｜$272.10｜+3.41%\n\n📉 12 月 30 日美股連跌第三天，小型股領跌，資安股逆勢走強。聯準會紀要仍關注通膨，公布前後美股跌勢加深。CME 利率期貨反映，明年 1 月升息一碼的機率約 85%。\n\n🔴 $SPCX 正常盤跌 2.27%。《紐約時報》報導 SpaceX 曾用 Claude 訓練 Grok，馬斯克稱，他曾暫停模型存取，數天內已恢復。\n\n🔴 $SKHY 跌 1.06%、$ASML 跌 0.55%。SK 海力士擬斥 65.3 億歐元採購 DUV 微影設備，預計分批交付至 2028 年底。\n\n🔴 $NRG 跌 0.81%。公司簽下德州資料中心長期購電協議，將供應約 1 GW 用電，首批配套機組目標 2029 年底上線。\n\n🟢 $SNAP 漲 5.73%。青少年使用 Snapchat 的多州和解目前估計約 3.5 億美元，仍待法院批准，最多可增至 5 億美元。\n\n🟢 $AVPT 漲 13.49%，收 22.040 美元。Google 揭露兩款 Gemini 4 模型的程式碼遭竊後，資安買盤延伸到資料治理股。\n\nhttps://www.alphalab.site/2026-12-30-daily-market-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
