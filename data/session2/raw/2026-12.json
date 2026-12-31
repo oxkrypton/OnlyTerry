@@ -3540,5 +3540,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168522,
+    "date": "2026-12-31T09:12:07+00:00",
+    "date_local": "2026-12-31T17:12:07+08:00",
+    "month": "2026-12",
+    "sender_id": 8500566474,
+    "text": "🟢 12/31 每日加密摘要｜比特幣和以太幣年末一起反彈。另一邊，Bittensor 遇襲後已恢復出塊，受影響的用戶還在等補償。\n\n+4.41%｜$BTC 報 50,933.78 美元。12/30 美國現貨 ETF 轉為淨流入 5,320 萬美元，富達 FBTC 進了 5,670 萬，貝萊德 IBIT 則出了 870 萬。\n\n+3.61%｜$ETH 報 1,634.53 美元。12/30 美國現貨 ETF 淨流入 2,190 萬美元，前一交易日則淨流出 2,000 萬。兩幣價格採 12/31 09:00:06 UTC 即時快照，ETF 是前一個美股交易日的結算。\n\nCoinGlass 在 12/31 稍早統計，比特幣近 24 小時約有 3.5 億美元空單遭清算，占比特幣清算總額 82.4%。空單被迫買回會放大漲勢，ETF 淨申購是另一筆買盤，兩邊看的時間不同。\n\n📜 英國 CARF 首個資料年度今天收尾，適用的加密資產服務商須在 2027 年 5 月 31 日前提交首份報告。ETF 這邊，21shares 的 TETH、TSOL、TDOG 預計在美東 1 月 28 日正常盤收盤時停止交易，持有至清算的份額按 2 月 4 日淨值以現金贖回。\n\n🚨 Bittensor 12/30 一度停擺。鏈上研究員 TraceFast 追蹤到五個帳戶約 22.9 萬枚 TAO 異常轉出，當時估值約 3,900 萬美元。主網當天恢復出塊，錢包金鑰的其中一種遷移方式仍停用。共同創辦人 Steeves 說約 9.1 萬枚 TAO 已追回，承諾以 TAO 補償受影響用戶，付款日還沒公布。\n\n🔥 停擺期間，封裝版 wTAO 還能在以太坊上交易，但跨鏈橋無法交付原生 TAO。The Defiant 比對 12/30 美東凌晨 4:10 的行情，當時 Uniswap 上的 wTAO 比 Kraken 上的原生 TAO 便宜約 27%。能成交和能換回原資產，是兩回事。\n\nhttps://www.alphalab.site/2026-12-31-daily-crypto-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
