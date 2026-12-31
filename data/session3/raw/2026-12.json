@@ -23630,5 +23630,47 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168550,
+    "date": "2026-12-31T14:10:43+00:00",
+    "date_local": "2026-12-31T22:10:43+08:00",
+    "month": "2026-12",
+    "sender_id": 1823953094,
+    "text": "这个我感觉大概率已经priced in了",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": 168470,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168551,
+    "date": "2026-12-31T14:11:52+00:00",
+    "date_local": "2026-12-31T22:11:52+08:00",
+    "month": "2026-12",
+    "sender_id": 1823953094,
+    "text": "很多人都预估要加息",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168552,
+    "date": "2026-12-31T14:12:01+00:00",
+    "date_local": "2026-12-31T22:12:01+08:00",
+    "month": "2026-12",
+    "sender_id": 1823953094,
+    "text": "没什么奇怪的",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
