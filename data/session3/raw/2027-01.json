@@ -292,5 +292,19 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168602,
+    "date": "2026-12-31T23:12:31+00:00",
+    "date_local": "2027-01-01T07:12:31+08:00",
+    "month": "2027-01",
+    "sender_id": 8500566474,
+    "text": "📊 今日市場速覽\n🔴 ▼ S&P 500｜7,265.61｜-0.90%\n🔴 ▼ NASDAQ 100｜27,264.36｜-1.06%\n🔴 ▼ Dow Jones｜49,520.78｜-0.88%\n🔴 ▼ Russell 2000｜2,621.44｜-0.90%\n\n🎯 每日核心追蹤\n🔴 ▼ $ANT Anthropic｜$144.70｜-5.65%\n🔴 ▼ $RKLB Rocket Lab｜$51.950｜-2.82%\n🟢 ▲ $MSTR Strategy｜$64.100｜+2.69%\n🔴 ▼ $MU Micron Technology｜$680.03｜-2.61%\n🔴 ▼ $NBIS Nebius Group｜$85.940｜-2.56%\n\n🔔 美股連四跌收年，銅礦股逆勢大漲\n\n🔴 市場押注伊朗局勢可能再升溫，油價跳漲，美國 10 年期公債殖利率升破 5.2%，科技股承壓。初領失業救濟金微升至 18.8 萬，Fed 會議紀要仍釋出可能續升息的訊號。標普 500 全年漲 6.1%，美股元旦休市，1 月 4 日恢復交易。\n\n🟢 $FCX 正常盤 +12.53%、收 56.300 美元。美國元旦起對指定進口精煉銅加徵 15% 關稅，2028 年元旦排定升至 30%。Freeport 供應約七成美國本土精煉銅，紐約銅相對倫敦的溢價是後續重點。\n\n🟢 $TGB 正常盤 +24.18%、收 7.190 美元，成交約 2,270 萬股。Trekor 在亞利桑那的 Florence Copper 第三季已產出 700 萬磅銅陰極。\n\n⚡ $XEL 簽下 20 年 AI 資料中心供電合約，預估新增約 80 億美元資本投資，支撐約 4.4 GW 新增發電容量。\n\n💊 $LLY 正常盤 -0.93%、收 1,326.73 美元。禮來元旦起向符合資格的自費患者提供指定低劑量 Zepbound 優惠，前兩個月每次配藥折抵 100 美元。\n\nhttps://www.alphalab.site/2026-12-31-daily-market-digest",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
