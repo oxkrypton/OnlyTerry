@@ -460,5 +460,33 @@
     "reply_to_msg_id": null,
     "reply_quote": null,
     "deleted": false
+  },
+  {
+    "id": 168679,
+    "date": "2027-01-02T04:21:58+00:00",
+    "date_local": "2027-01-02T12:21:58+08:00",
+    "month": "2027-01",
+    "sender_id": 1601339286,
+    "text": "美国给全世界送新年礼物🎁？",
+    "media": null,
+    "media_type": null,
+    "grouped_id": null,
+    "reply_to_msg_id": null,
+    "reply_quote": null,
+    "deleted": false
+  },
+  {
+    "id": 168681,
+    "date": "2027-01-02T05:00:34+00:00",
+    "date_local": "2027-01-02T13:00:34+08:00",
+    "month": "2027-01",
+    "sender_id": 5678341267,
+    "text": "AlphaLab × IBKR 年底加碼活動來啦！🙂\n\n上次沒跟到的朋友，這次符合活動資格的 IBKR 新用戶，一樣可以額外獲得 50 美元獎勵！\n\n活動表單於 2027/1/5 截止，有興趣的朋友記得把握時間～\n\n活動詳情及報名表單",
+    "media": null,
+    "media_type": "photo",
+    "grouped_id": null,
+    "reply_to_msg_id": 167155,
+    "reply_quote": null,
+    "deleted": false
   }
 ]
